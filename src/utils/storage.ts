@@ -702,10 +702,11 @@ export async function syncProgressToFirestore(
   progress: StudentProgress,
   uid: string
 ): Promise<boolean> {
-  const classCode = sanitizeCode(student.classCode, 'MN-4A26');
+ const classCode = sanitizeCode(student.classCode, 'MN-4A26');
   const classMeta = await lookupClassByCode(classCode);
-  if (!classMeta || !classMeta.ownerId) {
-    // Class doesn't exist in Firestore yet; skip cloud write gracefully while localStorage saves it.
+  const ownerId = classMeta?.ownerId || uid;
+
+  if (!ownerId) {
     return false;
   }
 
