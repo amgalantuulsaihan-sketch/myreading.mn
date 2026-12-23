@@ -1,0 +1,777 @@
+<!DOCTYPE html><html lang="mn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading.mn — 5 эхийн нэгдсэн шалгалт</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d2bde8f7838fce72===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#2563EB',
+        'brand-blue-hover': '#1D4ED8',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#495C95',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACBFFF',
+        'light-on-secondary-container': '#394C84',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#121C2A',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D0DBED',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E6EEFF',
+        'light-surface-container-high': '#DEE9FC',
+        'light-surface-container-highest': '#D9E3F6',
+        'light-on-surface': '#121C2A',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#27313F',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#091421',
+        'dark-on-background': '#D9E3F6',
+        'dark-surface': '#091421',
+        'dark-surface-dim': '#091421',
+        'dark-surface-bright': '#303A48',
+        'dark-surface-container-lowest': '#050F1C',
+        'dark-surface-container-low': '#121C2A',
+        'dark-surface-container': '#16202E',
+        'dark-surface-container-high': '#212B39',
+        'dark-surface-container-highest': '#2B3544',
+        'dark-on-surface': '#D9E3F6',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#D9E3F6',
+        'dark-inverse-on-surface': '#27313F',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'card-pad': '20px',
+        'xl': '24px',
+        'section': '32px',
+        'page-y': '40px',
+      },
+      fontFamily: {
+        'display': ['"Brygada 1918"', 'sans-serif'],
+        'headline': ['"Brygada 1918"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Brygada+1918:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Shared App Header -->
+    <header class="w-full border-b border-light-outline-variant/50 bg-light-surface-container-lowest">
+      <div class="max-w-5xl mx-auto px-lg py-md flex flex-wrap items-center justify-between gap-md">
+        <a href="../class-onboarding/ClassEntry.html" class="flex items-center gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+          <span class="material-symbols-outlined text-title-lg text-brand-blue" aria-hidden="true">menu_book</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">reading.mn</span>
+        </a>
+        <nav aria-label="Үндсэн цэс" class="flex flex-wrap items-center gap-sm">
+          <a href="../class-onboarding/ClassEntry.html" class="px-md py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ангид элсэх</span>
+          </a>
+          <a href="../levels-curriculum/LevelsCurriculum.html" aria-current="page" class="px-md py-xs rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant/60">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Түвшин ба Эхүүд</span>
+          </a>
+          <a href="../reading-practice/ReadingPractice.html" class="px-md py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Унших дасгал</span>
+          </a>
+          <a href="../class-progress/ClassProgress.html" class="px-md py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ангийн явц</span>
+          </a>
+          <a href="../teacher-dashboard/TeacherDashboard.html" class="px-md py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Багшийн самбар</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-4xl mx-auto px-lg py-xl md:py-page-y flex flex-col gap-xl">
+      <!-- Top Back Bar & Exam Selector -->
+      <div class="flex flex-wrap items-center justify-between gap-md">
+        <a href="../levels-curriculum/LevelsCurriculum.html" class="inline-flex items-center gap-xs text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Түвшин ба эхүүд рүү буцах</span>
+        </a>
+        <div class="flex items-center gap-sm">
+          <label for="exam-select" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Шалгалт сонгох:</label>
+          <select id="exam-select" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-md py-xs font-label text-label-sm text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+            <option value="1">Шалгалт 1 · Эх 1–5 (A-1)</option>
+            <option value="2">Шалгалт 2 · Эх 6–10 (A-1)</option>
+            <option value="3">Шалгалт 3 · Эх 11–15 (A1)</option>
+            <option value="4">Шалгалт 4 · Эх 16–20 (A1)</option>
+            <option value="5">Шалгалт 5 · Эх 21–25 (A+1)</option>
+            <option value="6">Шалгалт 6 · Эх 26–30 (A+1)</option>
+            <option value="7">Шалгалт 7 · Эх 31–35 (A2)</option>
+            <option value="8">Шалгалт 8 · Эх 36–40 (A2)</option>
+            <option value="9">Шалгалт 9 · Эх 41–45 (A2+)</option>
+            <option value="10">Шалгалт 10 · Эх 46–50 (A2+)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Exam Overview Card -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-card-pad md:p-xl shadow-sm border border-light-outline-variant/40 flex flex-col gap-md">
+        <div class="flex flex-wrap items-start justify-between gap-md">
+          <div class="flex flex-col gap-xs">
+            <div class="flex items-center gap-sm">
+              <span id="exam-level-badge" data-design-text-token="mono-md" class="font-mono text-mono-md px-sm py-0.5 rounded bg-brand-blue text-light-on-primary">A-1</span>
+              <span id="exam-range-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Эх 1–5 · Нэгдсэн шалгалт</span>
+            </div>
+            <h1 id="exam-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+              Нэгдсэн шалгалт №1: Үгийн сан ба Дүрэм
+            </h1>
+            <p id="exam-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+              Өмнөх 5 эхэд үзсэн гол үгсийн сан болон өгүүлбэрийн дүрмийг бататгах 10 асуулттай шалгалт. Тэнцэх босго: 70% (7 / 10).
+            </p>
+          </div>
+          <div class="px-md py-sm rounded-md bg-light-surface-container-low border border-light-outline-variant/60 flex items-center gap-sm">
+            <span class="material-symbols-outlined text-title-lg text-brand-blue" aria-hidden="true">quiz</span>
+            <span id="answered-counter" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">0 / 10 хариулсан</span>
+          </div>
+        </div>
+
+        <div class="pt-sm border-t border-light-outline-variant/40 flex flex-wrap items-center gap-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Хамрах эхүүд:</span>
+          <div id="covered-passages" class="flex flex-wrap gap-xs">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Result Banner (shown after submit) -->
+      <section id="result-banner" hidden class="rounded-md p-card-pad border flex flex-wrap items-center justify-between gap-md">
+        <div class="flex items-start gap-md">
+          <span id="result-icon" class="material-symbols-outlined text-headline-md" aria-hidden="true">verified</span>
+          <div class="flex flex-col gap-xs">
+            <h2 id="result-heading" data-design-text-token="headline-md" class="font-headline text-headline-md"></h2>
+            <p id="result-summary" data-design-text-token="body-md" class="font-body text-body-md"></p>
+            <div class="flex flex-wrap items-center gap-md mt-xs">
+              <span id="result-vocab-pill" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-sm py-0.5 rounded bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-on-surface"></span>
+              <span id="result-grammar-pill" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-sm py-0.5 rounded bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-on-surface"></span>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-md py-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-on-surface-variant">1 удаагийн оролт · Түгжигдсэн</span>
+          <a href="../levels-curriculum/LevelsCurriculum.html" class="inline-flex items-center justify-center bg-brand-blue hover:bg-brand-blue-hover text-light-on-primary rounded px-lg py-md transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Түвшин рүү буцах</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Exam Form: Part 1 (Vocabulary) + Part 2 (Grammar) -->
+      <form id="exam-form" class="flex flex-col gap-xl">
+        <!-- Part 1: Vocabulary -->
+        <section data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-md p-card-pad md:p-xl shadow-sm border border-light-outline-variant/40 flex flex-col gap-lg">
+          <header class="flex flex-wrap items-center justify-between gap-sm border-b border-light-outline-variant/50 pb-md">
+            <div class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-title-lg text-brand-blue" aria-hidden="true">translate</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                1-р хэсэг: Үгийн сан (Vocabulary)
+              </h2>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md px-sm py-0.5 rounded bg-light-surface-container-low text-light-primary">5 асуулт</span>
+          </header>
+          <div id="vocab-questions" class="flex flex-col gap-lg">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+
+        <!-- Part 2: Grammar -->
+        <section data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-md p-card-pad md:p-xl shadow-sm border border-light-outline-variant/40 flex flex-col gap-lg">
+          <header class="flex flex-wrap items-center justify-between gap-sm border-b border-light-outline-variant/50 pb-md">
+            <div class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-title-lg text-brand-blue" aria-hidden="true">spellcheck</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                2-р хэсэг: Дүрэм (Grammar)
+              </h2>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md px-sm py-0.5 rounded bg-light-surface-container-low text-light-primary">5 асуулт</span>
+          </header>
+          <div id="grammar-questions" class="flex flex-col gap-lg">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+
+        <!-- Submit Footer -->
+        <div class="flex flex-wrap items-center justify-between gap-md bg-light-surface-container-lowest rounded-md p-card-pad border border-light-outline-variant/40 shadow-sm">
+          <p id="submit-hint" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Шалгалтыг зөвхөн 1 удаа өгөх боломжтой тул бүх 10 асуултын хариултаа нягталсны дараа илгээнэ үү.
+          </p>
+          <button id="submit-exam-btn" type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm bg-brand-blue hover:bg-brand-blue-hover active:bg-light-primary text-light-on-primary rounded px-lg py-md transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">task_alt</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Шалгалтыг илгээх</span>
+          </button>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const EXAMS = {
+        1: {
+          level: "A-1",
+          range: "Эх 1–5",
+          title: "Нэгдсэн шалгалт №1: Үгийн сан ба Дүрэм",
+          passages: ["1. The Little Fish", "2. The Sleepy Cat", "3. The Green Frog", "4. The Tall Giraffe", "5. The Busy Bee"],
+          vocab: [
+            { q: "1. 'The little fish swims in the pond.' — 'pond' гэдэг үгийн утга аль нь вэ?", opts: ["Цөөрөм", "Ой мод", "Уул", "Гэр"], ans: 0, exp: "Pond нь жижиг цөөрөм, нуур гэсэн утгатай." },
+            { q: "2. 'The sleepy cat sits on a warm mat.' — 'sleepy' гэдэг нь ямар утгатай вэ?", opts: ["Өлсгөлөн", "Нойрмог", "Ууртай", "Хурдан"], ans: 1, exp: "Sleepy = нойрмог, унтмаар санагдсан." },
+            { q: "3. 'The green frog jumps high.' — 'jump' үйл үгийн утгыг ол.", opts: ["Унтах", "Үсрэх", "Сэлэх", "Унших"], ans: 1, exp: "Jump = үсрэх, харайх." },
+            { q: "4. 'The tall giraffe eats green leaves.' — 'leaves' гэдэг нь юу вэ?", opts: ["Навчнууд", "Чулуу", "Алим", "Цэцэгс"], ans: 0, exp: "Leaf (навч) үгийн олон тоо нь leaves (навчнууд)." },
+            { q: "5. 'The busy bee makes sweet honey.' — 'honey' гэдэг үгийн утга аль нь вэ?", opts: ["Сүү", "Зөгийн бал", "Талх", "Ус"], ans: 1, exp: "Honey = зөгийн бал." }
+          ],
+          grammar: [
+            { q: "6. Зөв 'to be' үйл үгийг нөх: The little fish ___ blue.", opts: ["am", "is", "are", "be"], ans: 1, exp: "Ганц тооны нэр үг (the little fish) дээр 'is' хэрэглэнэ." },
+            { q: "7. Олон тооны зөв хэлбэрийг сонго: One bee, three ___.", opts: ["bee", "bees", "beess", "is bee"], ans: 1, exp: "Ихэнх нэр үгийн олон тоо -s залгавраар үүснэ: bees." },
+            { q: "8. Энгийн одоо цагийн зөв хэлбэр: The green frog ___ on a rock.", opts: ["sit", "sits", "sitting", "are sit"], ans: 1, exp: "3-р бие ганц тоонд (he/she/it) үйл үг -s авна: sits." },
+            { q: "9. Зөв угтварыг сонго: The cat sleeps ___ the mat.", opts: ["on", "at", "to", "from"], ans: 0, exp: "Дэвсгэр, гадаргуу дээр гэхэд 'on' угтвар орно." },
+            { q: "10. Зөв төлөөний үгийг сонго: Look at the giraffe. ___ has a long neck.", opts: ["I", "You", "It", "We"], ans: 2, exp: "Амьтан, эд зүйлийг төлөөлүүлэхдээ 'It' хэрэглэнэ." }
+          ]
+        },
+        2: {
+          level: "A-1",
+          range: "Эх 6–10",
+          title: "Нэгдсэн шалгалт №2: Үгийн сан ба Дүрэм",
+          passages: ["6. Ben is Playing", "7. Anna's Doll Party", "8. Baking with Grandma", "9. A Day at the Park", "10. My Helpful Mother"],
+          vocab: [
+            { q: "1. 'Ben kicks the red ball.' — 'kick' гэдэг үгийн утга аль нь вэ?", opts: ["Өшиглөх", "Шидэх", "Барих", "Нуух"], ans: 0, exp: "Kick = өшиглөх." },
+            { q: "2. 'Grandma bakes a sweet cake.' — 'bake' гэдэг нь юу хийх вэ?", opts: ["Буцалгах", "Шарах / Жигнэх", "Угаах", "Хэрчих"], ans: 1, exp: "Bake = зууханд жигнэх." },
+            { q: "3. 'Children play on the swing at the park.' — 'swing' гэж юу вэ?", opts: ["Гулсуур", "Савлуур", "Вандан сандал", "Цэцэрлэг"], ans: 1, exp: "Swing = савлуур." },
+            { q: "4. 'My mother is very helpful.' — 'helpful' гэдэг үгийн утга аль нь вэ?", opts: ["Залхуу", "Тусч", "Чимээтэй", "Жижиг"], ans: 1, exp: "Helpful = тусч, тусламтгай." },
+            { q: "5. 'Anna invites her friends to a party.' — 'friends' гэдэг нь хэн бэ?", opts: ["Эгч нар", "Найзууд", "Багш нар", "Хөршүүд"], ans: 1, exp: "Friends = найзууд." }
+          ],
+          grammar: [
+            { q: "6. Одоо үргэлжлэх цаг: Ben ___ with his dog now.", opts: ["play", "plays", "is playing", "are playing"], ans: 2, exp: "Одоо болж буй үйлдэлд is/are + V-ing хэрэглэнэ: is playing." },
+            { q: "7. Хамаатуулах хэлбэр: ___ doll party is fun.", opts: ["Anna", "Annas", "Anna's", "Anna is"], ans: 2, exp: "Хүний нэр дээр 's залгаж хамаатуулах хэлбэр үүсгэнэ: Anna's." },
+            { q: "8. Олон тооны төлөөний үг: Grandma and I are in the kitchen. ___ bake cookies.", opts: ["She", "He", "They", "We"], ans: 3, exp: "Өөрөө болон өөр хүнийг хамтатган 'We' (бид) гэнэ." },
+            { q: "9. Зөв угтварыг сонго: We go ___ the park on Sunday.", opts: ["to", "on", "under", "between"], ans: 0, exp: "Чиглэл заахдаа 'go to' гэж хэрэглэнэ." },
+            { q: "10. Үгүйсгэх хэлбэр: She ___ sad today; she is happy.", opts: ["am not", "is not", "are not", "do not"], ans: 1, exp: "She + is not (isn't) зөв хэлбэр." }
+          ]
+        },
+        3: {
+          level: "A1",
+          range: "Эх 11–15",
+          title: "Нэгдсэн шалгалт №3: Үгийн сан ба Дүрэм",
+          passages: ["11. The Golden Sun", "12. Rain, Rain!", "13. Beautiful Snow", "14. The Apple Tree", "15. The Shiny Star"],
+          vocab: [
+            { q: "1. 'The golden sun shines brightly.' — 'brightly' гэдэг нь ямар утгатай вэ?", opts: ["Бүүдгэр", "Хурц тод", "Хүйтэн", "Аажмаар"], ans: 1, exp: "Brightly = тод, гэрэлтэн." },
+            { q: "2. 'Rain falls from dark clouds.' — 'cloud' гэж юу вэ?", opts: ["Үүл", "Салхи", "Нар", "Од"], ans: 0, exp: "Cloud = үүл." },
+            { q: "3. 'Snow covers the ground in winter.' — 'ground' гэдэг үгийн утга аль нь вэ?", opts: ["Тэнгэр", "Газар / Хөрс", "Дээвэр", "Мод"], ans: 1, exp: "Ground = газар, дэлхийн гадаргуу." },
+            { q: "4. 'Apples grow on the tree.' — 'grow' үйл үгийн утгыг ол.", opts: ["Унах", "Ургах", "Хөлдөх", "Хатах"], ans: 1, exp: "Grow = ургах, өсөх." },
+            { q: "5. 'A shiny star twinkles at night.' — 'shiny' гэдэг нь юу вэ?", opts: ["Гялалзсан", "Бүдэг", "Хүнд", "Харанхуй"], ans: 0, exp: "Shiny = гялалзсан, гэрэлтсэн." }
+          ],
+          grammar: [
+            { q: "6. Тоологдох ба үл тоологдох: There is ___ snow on the tree.", opts: ["a", "an", "some", "many"], ans: 2, exp: "Snow (цас) нь үл тоологдох нэр үг тул 'some' хэрэглэнэ." },
+            { q: "7. Угтвар үг: Stars shine ___ night.", opts: ["in", "on", "at", "under"], ans: 2, exp: "'at night' гэж тогтсон хэллэгээр хэрэглэдэг." },
+            { q: "8. Энгийн одоо цаг: Rain ___ down from the sky.", opts: ["fall", "falls", "falling", "to fall"], ans: 1, exp: "Rain (it) дээр үйл үг -s авна: falls." },
+            { q: "9. 'There is / There are': ___ five red apples on the branch.", opts: ["There is", "There are", "It is", "They is"], ans: 1, exp: "Олон тооны нэр үгийн өмнө 'There are' орно." },
+            { q: "10. Асуух өгүүлбэр: ___ the sun shine today?", opts: ["Do", "Does", "Is", "Are"], ans: 1, exp: "The sun (it) дээр энгийн одоо цагийн асуулт 'Does'-ээр эхэлнэ." }
+          ]
+        },
+        4: {
+          level: "A1",
+          range: "Эх 16–20",
+          title: "Нэгдсэн шалгалт №4: Үгийн сан ба Дүрэм",
+          passages: ["16. The Little Bird", "17. Toby the Tortoise", "18. My Nice Toy Box", "19. The Farm Animals", "20. Alice's New Bicycle"],
+          vocab: [
+            { q: "1. 'The bird builds a nest.' — 'nest' гэж юу вэ?", opts: ["Шувууны үүр", "Өд", "Далавч", "Хошуу"], ans: 0, exp: "Nest = шувууны үүр." },
+            { q: "2. 'Toby the tortoise walks slowly.' — 'tortoise' ямар амьтан бэ?", opts: ["Туулай", "Яст мэлхий", "Зараа", "Хэрэм"], ans: 1, exp: "Tortoise = яст мэлхий." },
+            { q: "3. 'I keep my toys in a wooden box.' — 'wooden' гэдэг үгийн утга аль нь вэ?", opts: ["Төмөр", "Модон", "Хуванцар", "Шилэн"], ans: 1, exp: "Wooden = модоор хийсэн, модон." },
+            { q: "4. 'Cows and sheep live on the farm.' — 'farm' гэж юу вэ?", opts: ["Ферм / Аж ахуй", "Хотын төв", "Дэлгүүр", "Сургууль"], ans: 0, exp: "Farm = ферм, мал аж ахуй." },
+            { q: "5. 'Alice rides her new bicycle.' — 'ride' үйл үгийн утгыг ол.", opts: ["Унах (дугуй, морь)", "Түрэх", "Засах", "Худалдаж авах"], ans: 0, exp: "Ride = дугуй, морь унах." }
+          ],
+          grammar: [
+            { q: "6. Чадвар заах үг: A little bird ___ fly high, but a tortoise cannot.", opts: ["can", "is", "has", "do"], ans: 0, exp: "Чадвар илэрхийлэхдээ 'can' хэрэглэнэ." },
+            { q: "7. Зөв өнгөрсөн цаг: Yesterday, Alice ___ her bicycle in the yard.", opts: ["ride", "rides", "rode", "riding"], ans: 2, exp: "Ride үйл үгийн жигд бус өнгөрсөн цаг нь 'rode'." },
+            { q: "8. Дайвар үг: Toby walks very ___.", opts: ["slow", "slowly", "slower", "slowness"], ans: 1, exp: "Үйл үгийг тодотгохдоо -ly дагавартай дайвар үг (slowly) авна." },
+            { q: "9. Жигд бус олон тоо: On the farm, there are ten ___.", opts: ["sheeps", "sheep", "sheepes", "a sheep"], ans: 1, exp: "Sheep (хонь) үгийн ганц ба олон тоо ижил 'sheep' байна." },
+            { q: "10. 'Have / Has': Alice ___ a blue helmet for her bike.", opts: ["have", "has", "having", "are"], ans: 1, exp: "3-р бие ганц тоонд (Alice) 'has' хэрэглэнэ." }
+          ]
+        },
+        5: {
+          level: "A+1",
+          range: "Эх 21–25",
+          title: "Нэгдсэн шалгалт №5: Үгийн сан ба Дүрэм",
+          passages: ["21. Crossing the River", "22. The Young Shepherd", "23. Autumn in the Valley", "24. Lost in the Library", "25. Painting the Ger"],
+          vocab: [
+            { q: "1. 'They crossed the river on a wooden bridge.' — 'bridge' гэж юу вэ?", opts: ["Завь", "Гүүр", "Эрэг", "Зам"], ans: 1, exp: "Bridge = гүүр." },
+            { q: "2. 'The young shepherd watched the flock.' — 'shepherd' гэж хэн бэ?", opts: ["Малчин / Хоньчин", "Тариачин", "Анчин", "Барилгачин"], ans: 0, exp: "Shepherd = хоньчин, малчин." },
+            { q: "3. 'Golden leaves fell in the valley.' — 'valley' гэдэг үгийн утга аль нь вэ?", opts: ["Оргил", "Хөндий", "Цөл", "Далай"], ans: 1, exp: "Valley = уулын хөндий." },
+            { q: "4. 'He found a quiet corner in the library.' — 'library' гэж юу вэ?", opts: ["Музей", "Номын сан", "Театр", "Зоогийн газар"], ans: 1, exp: "Library = номын сан." },
+            { q: "5. 'We painted traditional patterns on the door.' — 'patterns' гэж юу вэ?", opts: ["Хээ угалз", "Түлхүүр", "Цонх", "Будаг"], ans: 0, exp: "Patterns = хээ угалз, загвар." }
+          ],
+          grammar: [
+            { q: "6. Энгийн өнгөрсөн цаг: Last week, we ___ the ger together.", opts: ["paint", "paints", "painted", "painting"], ans: 2, exp: "Өнгөрсөн цаг (last week) тул -ed залгаж 'painted' болно." },
+            { q: "7. Харьцуулсан зэрэг: The river is ___ than the stream.", opts: ["wide", "wider", "widest", "more wide"], ans: 1, exp: "Богино тэмдэг нэрийн харьцуулсан зэрэг -er авна: wider." },
+            { q: "8. Холбоос үг: It was cold, ___ the shepherd wore his warm deel.", opts: ["so", "because", "or", "but"], ans: 0, exp: "Үр дагавар заахдаа 'so' (тиймээс) холбоос хэрэглэнэ." },
+            { q: "9. Өнгөрсөн цагийн асуулт: ___ you find the book in the library?", opts: ["Do", "Does", "Did", "Were"], ans: 2, exp: "Өнгөрсөн цагийн асуух өгүүлбэр 'Did'-ээр эхэлнэ." },
+            { q: "10. Зөв угтвар: Autumn arrives ___ September.", opts: ["in", "on", "at", "by"], ans: 0, exp: "Сар, улирлын өмнө 'in' угтвар орно." }
+          ]
+        },
+        6: {
+          level: "A+1",
+          range: "Эх 26–30",
+          title: "Нэгдсэн шалгалт №6: Үгийн сан ба Дүрэм",
+          passages: ["26. A Letter from Abroad", "27. The Music Lesson", "28. Planting Trees", "29. Night Under Stars", "30. Science Fair Day"],
+          vocab: [
+            { q: "1. 'She received a letter from abroad.' — 'abroad' гэдэг нь юу вэ?", opts: ["Хөдөө орон нутаг", "Гадаад орон", "Хөрш айл", "Сургууль"], ans: 1, exp: "Abroad = гадаад улс орон." },
+            { q: "2. 'Practice the melody every day.' — 'melody' гэж юу вэ?", opts: ["Аялгуу", "Үг", "Бүжиг", "Тайз"], ans: 0, exp: "Melody = хөгжмийн аялгуу." },
+            { q: "3. 'Water the saplings after planting.' — 'saplings' гэж юу вэ?", opts: ["Суулгац / Залуу мод", "Хөрс", "Хүрз", "Чулуу"], ans: 0, exp: "Sapling = залуу мод, суулгац." },
+            { q: "4. 'The campsite was peaceful at night.' — 'peaceful' гэдэг үгийн утга аль нь вэ?", opts: ["Аймшигтай", "Нам гүм, тайван", "Хөл хөдөлгөөнтэй", "Халуун"], ans: 1, exp: "Peaceful = тайван, амгалан." },
+            { q: "5. 'Students presented their science experiments.' — 'experiment' гэж юу вэ?", opts: ["Туршилт", "Зураг", "Шүлэг", "Тоглоом"], ans: 0, exp: "Experiment = шинжлэх ухааны туршилт." }
+          ],
+          grammar: [
+            { q: "6. Жигд бус өнгөрсөн цаг: My cousin ___ me a long letter yesterday.", opts: ["write", "writes", "wrote", "written"], ans: 2, exp: "Write үйл үгийн өнгөрсөн цаг нь 'wrote'." },
+            { q: "7. Тоо ба хэмжээ: How ___ trees did your class plant?", opts: ["much", "many", "any", "little"], ans: 1, exp: "Тоологдох олон тооны нэр үг (trees) дээр 'How many' асууна." },
+            { q: "8. Ирээдүй цаг: Next month, our school ___ hold another fair.", opts: ["will", "did", "was", "has"], ans: 0, exp: "Ирээдүйн төлөвлөгөө, үйлдлийг 'will + V' хэлбэрээр илэрхийлнэ." },
+            { q: "9. Тодорхой бус төлөөний үг: ___ in our group helped build the project.", opts: ["Everyone", "Anyone", "Everything", "Nowhere"], ans: 0, exp: "Хүмүүсийг бүгдийг нь заахад 'Everyone' (хүн бүр) хэрэглэнэ." },
+            { q: "10. 'Must / Should': You ___ water young trees regularly so they grow strong.", opts: ["should", "shouldn't", "can't", "aren't"], ans: 0, exp: "Зөвлөгөө өгөхдөө 'should' (хэрэгтэй) хэрэглэнэ." }
+          ]
+        },
+        7: {
+          level: "A2",
+          range: "Эх 31–35",
+          title: "Нэгдсэн шалгалт №7: Үгийн сан ба Дүрэм",
+          passages: ["31. Eagle Hunters of Altai", "32. The Morin Khuur Story", "33. How Rainbows Form", "34. Journey Across the Steppe", "35. Protecting Wild Horses"],
+          vocab: [
+            { q: "1. 'Eagle hunting is an ancient tradition.' — 'tradition' гэж юу вэ?", opts: ["Уламжлал", "Аялал", "Спорт", "Хувцас"], ans: 0, exp: "Tradition = уламжлал, ёс заншил." },
+            { q: "2. 'The morin khuur produces a rich sound.' — 'produce' үйл үгийн утгыг ол.", opts: ["Эвдэх", "Үүсгэх / Гаргах", "Нуух", "Хаях"], ans: 1, exp: "Produce = бий болгох, дуу гаргах." },
+            { q: "3. 'Sunlight bends through water droplets.' — 'droplets' гэж юу вэ?", opts: ["Жижиг дуслууд", "Үүлс", "Сүүдэр", "Цацраг"], ans: 0, exp: "Droplet = жижиг дусал." },
+            { q: "4. 'They traveled across the vast steppe.' — 'vast' гэдэг үгийн утга аль нь вэ?", opts: ["Давчуу", "Уудам өргөн", "Богино", "Хад чулуурхаг"], ans: 1, exp: "Vast = асар уудам, өргөн уужим." },
+            { q: "5. 'Rangers protect endangered wild horses.' — 'protect' гэдэг нь юу вэ?", opts: ["Хамгаалах", "Барих", "Хөөх", "Судлах"], ans: 0, exp: "Protect = хамгаалах." }
+          ],
+          grammar: [
+            { q: "6. Идэвхгүй хэв (Passive): The morin khuur ___ from wood and horsehair.", opts: ["makes", "is made", "made", "making"], ans: 1, exp: "Бүтээгдсэн гэдгийг 'is made' идэвхгүй хэвээр илэрхийлнэ." },
+            { q: "7. Нөхцөлт өгүүлбэр (1-р төрөл): If sunlight hits rain, a rainbow ___.", opts: ["appears", "appeared", "appearing", "to appear"], ans: 0, exp: "Байгалийн үзэгдэл, үнэн баримтад хоёр тал энгийн одоо цагт байна." },
+            { q: "8. Хамгийн давуу зэрэг: The Takhi is one of the ___ horses in the world.", opts: ["rare", "rarer", "rarest", "more rare"], ans: 2, exp: "Хамгийн давуу зэрэг: the rarest." },
+            { q: "9. Холбоос үг: ___ it was windy on the steppe, the riders kept going.", opts: ["Although", "Because", "So", "For"], ans: 0, exp: "Эсрэгцүүлэн холбохдоо 'Although' (хэдийгээр ... ч) хэрэглэнэ." },
+            { q: "10. Өнгөрсөн үргэлжлэх цаг: While they ___ across the valley, they saw deer.", opts: ["ride", "rode", "were riding", "are riding"], ans: 2, exp: "Өнгөрсөнд үргэлжилж байсан үйлдэлд 'were riding' орно." }
+          ]
+        },
+        8: {
+          level: "A2",
+          range: "Эх 36–40",
+          title: "Нэгдсэн шалгалт №8: Үгийн сан ба Дүрэм",
+          passages: ["36. The First Train Station", "37. A Day Without Screens", "38. Stars of the Night Sky", "39. Traditional Felt Making", "40. A Journey of Imagination"],
+          vocab: [
+            { q: "1. 'Passengers waited on the platform.' — 'passengers' гэж хэн бэ?", opts: ["Жолооч нар", "Зорчигчид", "Ажилчид", "Зочид"], ans: 1, exp: "Passenger = зорчигч." },
+            { q: "2. 'We spent the afternoon without digital screens.' — 'digital' гэдэг нь юу вэ?", opts: ["Цахим / Дижитал", "Цаасан", "Хуучны", "Урт"], ans: 0, exp: "Digital = дижитал, цахим." },
+            { q: "3. 'Astronomers observe distant galaxies.' — 'distant' гэдэг үгийн утга аль нь вэ?", opts: ["Ойрхон", "Алс холын", "Том", "Хурц"], ans: 1, exp: "Distant = алс холын, зайтай." },
+            { q: "4. 'Artisans press wet wool to make felt.' — 'felt' гэж юу вэ?", opts: ["Эсгий", "Торго", "Даавуу", "Арьс"], ans: 0, exp: "Felt = эсгий." },
+            { q: "5. 'Reading opens a journey of imagination.' — 'imagination' гэдэг нь юу вэ?", opts: ["Төсөөлөл", "Дүрэм", "Тооцоо", "Ажил"], ans: 0, exp: "Imagination = төсөөлөл, уран сэтгэмж." }
+          ],
+          grammar: [
+            { q: "6. Одоо төгссөн цаг: I ___ never seen so many stars before!", opts: ["am", "have", "did", "was"], ans: 1, exp: "Туршлага илэрхийлэхдээ 'have + V3' (have seen) хэрэглэнэ." },
+            { q: "7. Тодотгол гишүүн өгүүлбэр: The station ___ opened in 1949 is still busy.", opts: ["who", "which", "where", "what"], ans: 1, exp: "Эд зүйл, газрыг тодотгоход 'which' (эсвэл that) хэрэглэнэ." },
+            { q: "8. Үйл нэр (Gerund): ___ books helps grow your imagination.", opts: ["Read", "Reads", "Reading", "To reading"], ans: 2, exp: "Өгүүлбэрийн эзэн бие болж орохдоо үйл үг -ing авна: Reading." },
+            { q: "9. Зөв угтвар: Wool is soaked ___ warm water before pressing.", opts: ["in", "at", "on", "to"], ans: 0, exp: "Шингэн зүйлд дүрэх, норгох гэхэд 'in' хэрэглэнэ." },
+            { q: "10. Идэвхгүй хэв (Өнгөрсөн): The first railway ___ built many years ago.", opts: ["is", "was", "were", "has"], ans: 1, exp: "Ганц тоо + өнгөрсөн цагийн идэвхгүй хэв: was built." }
+          ]
+        },
+        9: {
+          level: "A2+",
+          range: "Эх 41–45",
+          title: "Нэгдсэн шалгалт №9: Үгийн сан ба Дүрэм",
+          passages: ["41. Digital Citizenship at School", "42. Harnessing Wind and Sun", "43. The Art of Public Speaking", "44. Volunteering in the Community", "45. Crossroads of the Silk Road"],
+          vocab: [
+            { q: "1. 'Evaluate whether sources are credible.' — 'credible' гэдэг үгийн утга аль нь вэ?", opts: ["Хуурамч", "Найдвартай / Итгэж болохуйц", "Удаан", "Нууц"], ans: 1, exp: "Credible (B2) = итгэж болохуйц, найдвартай." },
+            { q: "2. 'Renewable sunlight rarely pollutes the atmosphere.' — 'renewable' гэж юу вэ?", opts: ["Нөхөн сэргээгддэг", "Нэг удаагийн", "Аюултай", "Хямд"], ans: 0, exp: "Renewable (B1/B2) = нөхөн сэргээгддэг (эрчим хүч)." },
+            { q: "3. 'Many students feel apprehensive before presenting.' — 'apprehensive' гэдэг нь ямар утгатай вэ?", opts: ["Айж эмээсэн / Санаа зовсон", "Уйтгартай", "Баяртай", "Ядарсан"], ans: 0, exp: "Apprehensive (B2) = түгшсэн, санаа зовсон." },
+            { q: "4. 'Volunteering built genuine empathy among students.' — 'empathy' гэж юу вэ?", opts: ["Бусдыг ойлгож мэдрэх сэтгэл", "Өрсөлдөөн", "Маргаан", "Чимээ"], ans: 0, exp: "Empathy (B2) = бусдын оронд өөрийгөө тавьж ойлгох сэтгэл." },
+            { q: "5. 'Oasis towns prospered into vibrant markets.' — 'prospered' үйл үгийн утгыг ол.", opts: ["Сүйрсэн", "Цэцэглэн хөгжсөн", "Хоосорсон", "Нуугдсан"], ans: 1, exp: "Prosper (B2) = цэцэглэн хөгжих, дэвжих." }
+          ],
+          grammar: [
+            { q: "6. Үйл нэр (Gerund): ___ whether sources are credible protects your privacy.", opts: ["Evaluate", "Evaluates", "Evaluating", "Evaluated"], ans: 2, exp: "Өгүүлбэрийн эзэн бие болж орохдоо үйл үг -ing авна: Evaluating." },
+            { q: "7. Зөв холбоос: ___ coal, renewable wind and sun never run out.", opts: ["Unlike", "Because", "Although", "Unless"], ans: 0, exp: "Хоёр зүйлийг эсрэгцүүлэн харьцуулахдаа 'Unlike' (ялгаатай нь) хэрэглэнэ." },
+            { q: "8. Эсрэгцүүлэх холбоос: Organizing arguments reduces anxiety, ___ a brief pause shows confidence.", opts: ["while", "so", "for", "nor"], ans: 0, exp: "'while' нь хоёр үйлдлийг зэрэгцүүлэн харьцуулахад орно." },
+            { q: "9. Зөв угтвар: Teaching did not interfere ___ their own assignments.", opts: ["with", "on", "at", "to"], ans: 0, exp: "'interfere with' = саад болох гэж тогтсон угтвартай хэрэглэгдэнэ." },
+            { q: "10. Тодотгол гишүүн өгүүлбэр: Towns ___ travelers exchanged languages grew rapidly.", opts: ["which", "where", "who", "whose"], ans: 1, exp: "Газар орныг тодотгож 'тэнд' гэсэн утгаар 'where' хэрэглэнэ." }
+          ]
+        },
+        10: {
+          level: "A2+",
+          range: "Эх 46–50",
+          title: "Нэгдсэн шалгалт №10: Үгийн сан ба Дүрэм",
+          passages: ["46. Protecting Marine Ecosystems", "47. Smart Time Management", "48. AI Tools in Everyday Learning", "49. Preserving Historic Architecture", "50. Lifelong Curiosity"],
+          vocab: [
+            { q: "1. 'Coral reefs shelter rich biodiversity.' — 'biodiversity' гэж юу вэ?", opts: ["Биологийн олон янз байдал", "Усны температур", "Элсэн цөл", "Чулуун хад"], ans: 0, exp: "Biodiversity (B2) = амьтан, ургамлын биологийн олон янз байдал." },
+            { q: "2. 'Divide assignments into focus intervals without distractions.' — 'distractions' гэж юу вэ?", opts: ["Анхаарал сарниулах зүйлс", "Даалгаврын хариу", "Амралтын өдөр", "Тэмдэглэл"], ans: 0, exp: "Distraction (B1/B2) = анхаарал сарниулах зүйл." },
+            { q: "3. 'Students should verify facts independently.' — 'verify' үйл үгийн утгыг ол.", opts: ["Мартах", "Шалгаж баталгаажуулах", "Хуулах", "Устгах"], ans: 1, exp: "Verify (B2) = үнэн зөвийг шалгаж баталгаажуулах." },
+            { q: "4. 'Heritage structures are renovated rather than demolished.' — 'renovated' гэдэг нь юу вэ?", opts: ["Нураасан", "Сэргээн засварласан", "Хорьсон", "Худалдсан"], ans: 1, exp: "Renovate (B2) = сэргээн засварлах, шинэчлэх." },
+            { q: "5. 'Graduating is not the conclusion of education.' — 'conclusion' гэж юу вэ?", opts: ["Эхлэл", "Төгсгөл / Дүгнэлт", "Шалгалт", "Зорилго"], ans: 1, exp: "Conclusion (B1) = төгсгөл, дүгнэлт." }
+          ],
+          grammar: [
+            { q: "6. Идэвхгүй хэв (Одоо): When heritage buildings ___ renovated, neighborhoods keep their identity.", opts: ["is", "are", "was", "has"], ans: 1, exp: "Олон тооны нэр үг (buildings) дээр одоо цагийн идэвхгүй хэв 'are renovated' орно." },
+            { q: "7. Харьцуулах бүтэц: Technology works best as an assistant ___ a shortcut.", opts: ["rather than", "instead", "because of", "such as"], ans: 0, exp: "'rather than' = ...-аас илүүтэйгээр, ... биш харин гэсэн утгатай." },
+            { q: "8. Дайвар үг: Scientists ___ acquire new skills throughout life.", opts: ["continual", "continually", "continue", "continuing"], ans: 1, exp: "Үйл үгийг (acquire) тодотгохдоо -ly дагавартай дайвар үг (continually) авна." },
+            { q: "9. Одоо төгссөн цаг: By completing fifty passages, you ___ demonstrated steady reading.", opts: ["has", "have", "had", "are"], ans: 1, exp: "'you' төлөөний үгтэй 'have + V3' (have demonstrated) хэрэглэнэ." },
+            { q: "10. Нөхцөл ба боломж: Young people can help ___ vulnerable oceans for future generations.", opts: ["preserve", "preserving", "preserved", "preserves"], ans: 0, exp: "'help' үйл үгийн дараа үндсэн хэлбэр (preserve) шууд орж болно." }
+          ]
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      let currentExamId = Number(params.get("exam")) || 1;
+      if (!EXAMS[currentExamId]) currentExamId = 1;
+
+      const examSelect = document.getElementById("exam-select");
+      const levelBadge = document.getElementById("exam-level-badge");
+      const rangeLabel = document.getElementById("exam-range-label");
+      const examTitle = document.getElementById("exam-title");
+      const coveredEl = document.getElementById("covered-passages");
+      const vocabBox = document.getElementById("vocab-questions");
+      const grammarBox = document.getElementById("grammar-questions");
+      const answeredCounter = document.getElementById("answered-counter");
+      const examForm = document.getElementById("exam-form");
+      const resultBanner = document.getElementById("result-banner");
+      const resultIcon = document.getElementById("result-icon");
+      const resultHeading = document.getElementById("result-heading");
+      const resultSummary = document.getElementById("result-summary");
+      const resultVocabPill = document.getElementById("result-vocab-pill");
+      const resultGrammarPill = document.getElementById("result-grammar-pill");
+      const submitBtn = document.getElementById("submit-exam-btn");
+
+      examSelect.value = String(currentExamId);
+
+      function renderQuestionGroup(container, list, prefix) {
+        container.innerHTML = "";
+        list.forEach(function (item, idx) {
+          const qName = prefix + "_" + idx;
+          const fs = document.createElement("fieldset");
+          fs.setAttribute("data-component-id", "radio-card");
+          fs.setAttribute("data-component-type", "radio");
+          fs.setAttribute("data-component-variant", "card-radio");
+          fs.className = "flex flex-col gap-sm";
+
+          const legend = document.createElement("legend");
+          legend.setAttribute("data-design-text-token", "title-md");
+          legend.className = "font-title text-title-md text-light-on-surface mb-xs";
+          legend.textContent = item.q;
+          fs.appendChild(legend);
+
+          const optsGrid = document.createElement("div");
+          optsGrid.className = "grid grid-cols-1 md:grid-cols-2 gap-sm";
+
+          item.opts.forEach(function (optText, optIdx) {
+            const label = document.createElement("label");
+            label.className = "flex items-center gap-md p-md rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low cursor-pointer transition-colors duration-state-change";
+            label.setAttribute("data-opt-label", qName + "_" + optIdx);
+
+            const input = document.createElement("input");
+            input.type = "radio";
+            input.name = qName;
+            input.value = String(optIdx);
+            input.className = "h-4 w-4 text-brand-blue border-light-outline focus:ring-light-primary";
+            input.addEventListener("change", updateAnsweredCount);
+
+            const span = document.createElement("span");
+            span.setAttribute("data-design-text-token", "body-md");
+            span.className = "font-body text-body-md text-light-on-surface";
+            span.textContent = optText;
+
+            label.appendChild(input);
+            label.appendChild(span);
+            optsGrid.appendChild(label);
+          });
+
+          fs.appendChild(optsGrid);
+
+          const expDiv = document.createElement("div");
+          expDiv.id = "exp_" + qName;
+          expDiv.hidden = true;
+          expDiv.className = "mt-xs px-md py-sm rounded bg-light-surface-container-low border border-light-outline-variant/50";
+          expDiv.innerHTML = '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant"></span>';
+          fs.appendChild(expDiv);
+
+          container.appendChild(fs);
+        });
+      }
+
+      function updateAnsweredCount() {
+        const checked = examForm.querySelectorAll('input[type="radio"]:checked').length;
+        answeredCounter.textContent = checked + " / 10 хариулсан";
+      }
+
+      function getSavedExam(examId) {
+        try {
+          const rawStudent = localStorage.getItem("readingmn_active_student");
+          if (!rawStudent) return null;
+          const st = JSON.parse(rawStudent);
+          if (!st || !st.name || !st.classCode) return null;
+          const pKey = "readingmn_progress_" + st.classCode.toUpperCase() + "_" + st.name.toLowerCase();
+          const rawProg = localStorage.getItem(pKey);
+          if (!rawProg) return null;
+          const prog = JSON.parse(rawProg);
+          return prog && prog.checkpointExams ? prog.checkpointExams[String(examId)] || null : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function lockAndShowResult(vocabScore, grammarScore) {
+        const totalScore = vocabScore + grammarScore;
+        const pct = Math.round((totalScore / 10) * 100);
+        const passed = totalScore >= 7;
+
+        examForm.querySelectorAll('input[type="radio"]').forEach(function (inp) {
+          inp.disabled = true;
+        });
+
+        resultBanner.hidden = false;
+        resultBanner.className = "rounded-md p-card-pad border flex flex-wrap items-center justify-between gap-md " +
+          (passed ? "bg-light-surface-container-low border-success" : "bg-light-error-container/40 border-light-error");
+        resultIcon.textContent = passed ? "verified" : "info";
+        resultIcon.className = "material-symbols-outlined text-headline-md " + (passed ? "text-success" : "text-light-error");
+        resultHeading.textContent = passed
+          ? "Баяр хүргэе! Шалгалтад тэнцлээ (" + totalScore + " / 10 · " + pct + "%)"
+          : "Шалгалтын оноо: " + totalScore + " / 10 (" + pct + "%) — Ганц удаагийн оролт дууссан";
+        resultHeading.className = "font-headline text-headline-md " + (passed ? "text-success" : "text-light-on-error-container");
+        resultSummary.textContent = passed
+          ? "Та 5 эхийн үгийн сан болон дүрмийн мэдлэгээ амжилттай баталгаажууллаа. Энэ шалгалтыг 1 удаа өгсөн тул дүн хадгалагдлаа."
+          : "Тэнцэх босго 7 / 10 (70%). Энэ шалгалтыг зөвхөн 1 удаа өгөх боломжтой тул таны дүн хадгалагдаж түгжигдлээ.";
+        resultSummary.className = "font-body text-body-md text-light-on-surface";
+        resultVocabPill.textContent = "Үгийн сан: " + vocabScore + " / 5";
+        resultGrammarPill.textContent = "Дүрэм: " + grammarScore + " / 5";
+
+        submitBtn.disabled = true;
+        submitBtn.classList.add("opacity-60", "cursor-not-allowed");
+        const submitLabel = submitBtn.querySelector('[data-design-text-token="label-lg"]');
+        if (submitLabel) submitLabel.textContent = "Шалгалт өгсөн (Түгжигдсэн)";
+      }
+
+      function gradeAndHighlight(list, prefix) {
+        let pts = 0;
+        list.forEach(function (item, idx) {
+          const qName = prefix + "_" + idx;
+          const selected = examForm.querySelector('input[name="' + qName + '"]:checked');
+          const chosen = selected ? Number(selected.value) : -1;
+          const isCorrect = chosen === item.ans;
+          if (isCorrect) pts++;
+
+          item.opts.forEach(function (_, optIdx) {
+            const lbl = examForm.querySelector('[data-opt-label="' + qName + '_' + optIdx + '"]');
+            if (!lbl) return;
+            lbl.classList.remove("border-light-outline-variant", "bg-light-surface-container-lowest", "border-success", "bg-light-surface-container-low", "border-light-error", "bg-light-error-container/40");
+            if (optIdx === item.ans) {
+              lbl.classList.add("border-success", "bg-light-surface-container-low");
+            } else if (optIdx === chosen && !isCorrect) {
+              lbl.classList.add("border-light-error", "bg-light-error-container/40");
+            } else {
+              lbl.classList.add("border-light-outline-variant", "bg-light-surface-container-lowest");
+            }
+          });
+
+          const expEl = document.getElementById("exp_" + qName);
+          if (expEl) {
+            expEl.hidden = false;
+            const span = expEl.querySelector("span");
+            span.textContent = (isCorrect ? "Зөв! " : "Буруу. ") + item.exp;
+            span.className = "font-label text-label-sm " + (isCorrect ? "text-success" : "text-light-on-error-container");
+          }
+        });
+        return pts;
+      }
+
+      function loadExam(id) {
+        currentExamId = id;
+        const data = EXAMS[id];
+        levelBadge.textContent = data.level;
+        rangeLabel.textContent = data.range + " · Нэгдсэн шалгалт";
+        examTitle.textContent = data.title;
+
+        coveredEl.innerHTML = "";
+        data.passages.forEach(function (pTitle) {
+          const chip = document.createElement("span");
+          chip.setAttribute("data-design-text-token", "label-sm");
+          chip.className = "font-label text-label-sm px-sm py-0.5 rounded bg-light-surface-container-low border border-light-outline-variant/50 text-light-on-surface";
+          chip.textContent = pTitle;
+          coveredEl.appendChild(chip);
+        });
+
+        renderQuestionGroup(vocabBox, data.vocab, "v");
+        renderQuestionGroup(grammarBox, data.grammar, "g");
+
+        const saved = getSavedExam(id);
+        if (saved) {
+          if (saved.answers) {
+            Object.keys(saved.answers).forEach(function (qName) {
+              const radio = examForm.querySelector('input[name="' + qName + '"][value="' + saved.answers[qName] + '"]');
+              if (radio) radio.checked = true;
+            });
+          }
+          const vPts = gradeAndHighlight(data.vocab, "v");
+          const gPts = gradeAndHighlight(data.grammar, "g");
+          lockAndShowResult(
+            typeof saved.vocabScore === "number" ? saved.vocabScore : vPts,
+            typeof saved.grammarScore === "number" ? saved.grammarScore : gPts
+          );
+        } else {
+          resultBanner.hidden = true;
+          submitBtn.disabled = false;
+          submitBtn.classList.remove("opacity-60", "cursor-not-allowed");
+          const submitLabel = submitBtn.querySelector('[data-design-text-token="label-lg"]');
+          if (submitLabel) submitLabel.textContent = "Шалгалтыг илгээх";
+        }
+        updateAnsweredCount();
+      }
+
+      function saveExamResult(examId, score, vocabScore, grammarScore, passed, answers) {
+        try {
+          const rawStudent = localStorage.getItem("readingmn_active_student");
+          if (!rawStudent) return;
+          const st = JSON.parse(rawStudent);
+          if (!st || !st.name || !st.classCode) return;
+          const pKey = "readingmn_progress_" + st.classCode.toUpperCase() + "_" + st.name.toLowerCase();
+          const rawProg = localStorage.getItem(pKey);
+          const prog = rawProg ? JSON.parse(rawProg) : { name: st.name, classCode: st.classCode, completedStories: [] };
+          if (!prog.checkpointExams) prog.checkpointExams = {};
+          prog.checkpointExams[String(examId)] = {
+            score: score,
+            total: 10,
+            vocabScore: vocabScore,
+            grammarScore: grammarScore,
+            passed: passed,
+            answers: answers,
+            locked: true,
+            date: new Date().toISOString().slice(0, 10)
+          };
+          localStorage.setItem(pKey, JSON.stringify(prog));
+        } catch (e) {}
+      }
+
+      examForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (submitBtn.disabled) return;
+        const data = EXAMS[currentExamId];
+        const answers = {};
+        examForm.querySelectorAll('input[type="radio"]:checked').forEach(function (inp) {
+          answers[inp.name] = Number(inp.value);
+        });
+
+        const vocabScore = gradeAndHighlight(data.vocab, "v");
+        const grammarScore = gradeAndHighlight(data.grammar, "g");
+        const totalScore = vocabScore + grammarScore;
+        const passed = totalScore >= 7;
+
+        lockAndShowResult(vocabScore, grammarScore);
+        saveExamResult(currentExamId, totalScore, vocabScore, grammarScore, passed, answers);
+        resultBanner.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+
+      examSelect.addEventListener("change", function () {
+        loadExam(Number(examSelect.value));
+      });
+
+      loadExam(currentExamId);
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,251 @@
+{
+  "entities": {
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Trusted administrator account marker.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "description": "Verified administrator email",
+          "maxLength": 200
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        }
+      },
+      "required": ["userId", "email", "createdAt"]
+    },
+    "School": {
+      "title": "School",
+      "description": "Registered school and primary teacher record on Reading.mn.",
+      "type": "object",
+      "properties": {
+        "schoolCode": {
+          "type": "string",
+          "description": "Unique uppercase school code (e.g., SCH-2026)",
+          "minLength": 3,
+          "maxLength": 32,
+          "pattern": "^[A-Z0-9\\-]+$"
+        },
+        "aimag": {
+          "type": "string",
+          "description": "Aimag or capital city",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "soum": {
+          "type": "string",
+          "description": "Soum or district",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "schoolName": {
+          "type": "string",
+          "description": "Official school name",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "teacherName": {
+          "type": "string",
+          "description": "Registering teacher display name",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of owning teacher",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp"
+        }
+      },
+      "required": ["schoolCode", "aimag", "soum", "schoolName", "teacherName", "ownerId", "createdAt", "updatedAt"]
+    },
+    "ClassRoom": {
+      "title": "ClassRoom",
+      "description": "Teacher-created class within a registered school.",
+      "type": "object",
+      "properties": {
+        "classCode": {
+          "type": "string",
+          "description": "Unique uppercase class join code (e.g., MN-4A26)",
+          "minLength": 3,
+          "maxLength": 32,
+          "pattern": "^[A-Z0-9\\-]+$"
+        },
+        "className": {
+          "type": "string",
+          "description": "Class title",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "schoolCode": {
+          "type": "string",
+          "description": "Parent school code",
+          "minLength": 3,
+          "maxLength": 32,
+          "pattern": "^[A-Z0-9\\-]+$"
+        },
+        "teacherName": {
+          "type": "string",
+          "description": "Teacher display name",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of teacher",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp"
+        }
+      },
+      "required": ["classCode", "className", "schoolCode", "teacherName", "ownerId", "createdAt", "updatedAt"]
+    },
+    "StudentProgress": {
+      "title": "StudentProgress",
+      "description": "Student reading completion, quiz scores, pronunciation, dictation, and checkpoint exam records.",
+      "type": "object",
+      "properties": {
+        "progressId": {
+          "type": "string",
+          "description": "Document identifier",
+          "minLength": 3,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of student",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "teacherId": {
+          "type": "string",
+          "description": "Firebase Auth UID of owning class teacher",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "description": "Student display name",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "classCode": {
+          "type": "string",
+          "description": "Joined class code",
+          "minLength": 3,
+          "maxLength": 32,
+          "pattern": "^[A-Z0-9\\-]+$"
+        },
+        "schoolCode": {
+          "type": "string",
+          "description": "Joined school code",
+          "minLength": 3,
+          "maxLength": 32,
+          "pattern": "^[A-Z0-9\\-]+$"
+        },
+        "lastStoryId": {
+          "type": "integer",
+          "description": "Most recently opened story ID (1-50)"
+        },
+        "completedStories": {
+          "type": "array",
+          "description": "List of completed story IDs (max 50)"
+        },
+        "quizResults": {
+          "type": "object",
+          "description": "Map of storyId to quiz score/total"
+        },
+        "dictationRecords": {
+          "type": "object",
+          "description": "Map of storyId to submitted dictation record"
+        },
+        "checkpointExams": {
+          "type": "object",
+          "description": "Map of examId (1-10) to locked exam score"
+        },
+        "pronunciationResults": {
+          "type": "object",
+          "description": "Map of storyId to pronunciation attempt record"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp"
+        }
+      },
+      "required": [
+        "progressId",
+        "ownerId",
+        "teacherId",
+        "name",
+        "classCode",
+        "schoolCode",
+        "lastStoryId",
+        "completedStories",
+        "quizResults",
+        "dictationRecords",
+        "checkpointExams",
+        "pronunciationResults",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Admin UIDs allowed platform-wide reporting access."
+    },
+    "/schools/{schoolCode}": {
+      "schema": { "$ref": "#/entities/School" },
+      "description": "School directory and teacher ownership records."
+    },
+    "/classes/{classCode}": {
+      "schema": { "$ref": "#/entities/ClassRoom" },
+      "description": "Classes belonging to registered schools."
+    },
+    "/studentProgress/{progressId}": {
+      "schema": { "$ref": "#/entities/StudentProgress" },
+      "description": "Student learning progress records scoped by owner and class teacher."
+    }
+  }
+}

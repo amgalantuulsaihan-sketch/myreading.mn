@@ -1,0 +1,199 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Pillar 0: Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Reusable Hardened Primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
+        (request.auth.token.email_verified == true && request.auth.token.email == 'amgalantuulsaihan@gmail.com')
+      );
+    }
+
+    function isValidSchool(data) {
+      return data.keys().hasAll(['schoolCode', 'aimag', 'soum', 'schoolName', 'teacherName', 'ownerId', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['schoolCode', 'aimag', 'soum', 'schoolName', 'teacherName', 'ownerId', 'createdAt', 'updatedAt'])
+        && data.schoolCode is string && data.schoolCode.size() >= 3 && data.schoolCode.size() <= 32 && data.schoolCode.matches('^[A-Z0-9\\-]+$')
+        && data.aimag is string && data.aimag.size() >= 1 && data.aimag.size() <= 60
+        && data.soum is string && data.soum.size() >= 1 && data.soum.size() <= 80
+        && data.schoolName is string && data.schoolName.size() >= 1 && data.schoolName.size() <= 120
+        && data.teacherName is string && data.teacherName.size() >= 1 && data.teacherName.size() <= 80
+        && data.ownerId is string && isValidId(data.ownerId)
+        && (data.ownerId == request.auth.uid || isAdmin())
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidClassRoom(data) {
+      return data.keys().hasAll(['classCode', 'className', 'schoolCode', 'teacherName', 'ownerId', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['classCode', 'className', 'schoolCode', 'teacherName', 'ownerId', 'createdAt', 'updatedAt'])
+        && data.classCode is string && data.classCode.size() >= 3 && data.classCode.size() <= 32 && data.classCode.matches('^[A-Z0-9\\-]+$')
+        && data.className is string && data.className.size() >= 1 && data.className.size() <= 120
+        && data.schoolCode is string && data.schoolCode.size() >= 3 && data.schoolCode.size() <= 32 && data.schoolCode.matches('^[A-Z0-9\\-]+$')
+        && data.teacherName is string && data.teacherName.size() >= 1 && data.teacherName.size() <= 80
+        && data.ownerId is string && isValidId(data.ownerId)
+        && (data.ownerId == request.auth.uid || isAdmin())
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidStudentProgress(data) {
+      return data.keys().hasAll([
+          'progressId', 'ownerId', 'teacherId', 'name', 'classCode', 'schoolCode',
+          'lastStoryId', 'completedStories', 'quizResults', 'dictationRecords',
+          'checkpointExams', 'pronunciationResults', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'progressId', 'ownerId', 'teacherId', 'name', 'classCode', 'schoolCode',
+          'lastStoryId', 'completedStories', 'quizResults', 'dictationRecords',
+          'checkpointExams', 'pronunciationResults', 'createdAt', 'updatedAt'
+        ])
+        && data.progressId is string && data.progressId.size() >= 3 && data.progressId.size() <= 128 && isValidId(data.progressId)
+        && data.ownerId is string && isValidId(data.ownerId)
+        && (data.ownerId == request.auth.uid || isAdmin())
+        && data.teacherId is string && isValidId(data.teacherId)
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 80
+        && data.classCode is string && data.classCode.size() >= 3 && data.classCode.size() <= 32 && data.classCode.matches('^[A-Z0-9\\-]+$')
+        && data.schoolCode is string && data.schoolCode.size() >= 3 && data.schoolCode.size() <= 32 && data.schoolCode.matches('^[A-Z0-9\\-]+$')
+        && data.lastStoryId is int && data.lastStoryId >= 1 && data.lastStoryId <= 50
+        && data.completedStories is list && data.completedStories.size() <= 50
+        && (data.completedStories.size() == 0 || data.completedStories[0] is int)
+        && data.quizResults is map && data.quizResults.size() <= 50
+        && data.dictationRecords is map && data.dictationRecords.size() <= 50
+        && data.checkpointExams is map && data.checkpointExams.size() <= 10
+        && data.pronunciationResults is map && data.pronunciationResults.size() <= 50
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /admins/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && (request.auth.uid == userId || isAdmin());
+      allow list: if isAdmin();
+      allow create, update, delete: if isAdmin() && isValidId(userId);
+    }
+
+    match /schools/{schoolCode} {
+      allow get: if isSignedIn() && isValidId(schoolCode) && (existing().ownerId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());
+      allow create: if isVerifiedUser()
+        && isValidId(schoolCode)
+        && isValidSchool(incoming())
+        && incoming().schoolCode == schoolCode
+        && incoming().ownerId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser()
+        && isValidId(schoolCode)
+        && isValidSchool(incoming())
+        && incoming().schoolCode == existing().schoolCode
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin() ||
+          (
+            existing().ownerId == request.auth.uid
+            && incoming().diff(existing()).affectedKeys().hasOnly(['aimag', 'soum', 'schoolName', 'teacherName', 'updatedAt'])
+          )
+        );
+      allow delete: if isVerifiedUser() && isValidId(schoolCode) && (existing().ownerId == request.auth.uid || isAdmin());
+    }
+
+    match /classes/{classCode} {
+      allow get: if isSignedIn() && isValidId(classCode);
+      allow list: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());
+      allow create: if isVerifiedUser()
+        && isValidId(classCode)
+        && isValidClassRoom(incoming())
+        && incoming().classCode == classCode
+        && incoming().ownerId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && exists(/databases/$(database)/documents/schools/$(incoming().schoolCode))
+        && (
+          isAdmin() ||
+          get(/databases/$(database)/documents/schools/$(incoming().schoolCode)).data.ownerId == request.auth.uid
+        );
+      allow update: if isVerifiedUser()
+        && isValidId(classCode)
+        && isValidClassRoom(incoming())
+        && incoming().classCode == existing().classCode
+        && incoming().schoolCode == existing().schoolCode
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin() ||
+          (
+            existing().ownerId == request.auth.uid
+            && incoming().diff(existing()).affectedKeys().hasOnly(['className', 'teacherName', 'updatedAt'])
+          )
+        );
+      allow delete: if isVerifiedUser() && isValidId(classCode) && (existing().ownerId == request.auth.uid || isAdmin());
+    }
+
+    match /studentProgress/{progressId} {
+      allow get: if isSignedIn()
+        && isValidId(progressId)
+        && (existing().ownerId == request.auth.uid || existing().teacherId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn()
+        && (resource.data.ownerId == request.auth.uid || resource.data.teacherId == request.auth.uid || isAdmin());
+      allow create: if isVerifiedUser()
+        && isValidId(progressId)
+        && isValidStudentProgress(incoming())
+        && incoming().progressId == progressId
+        && incoming().ownerId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && exists(/databases/$(database)/documents/classes/$(incoming().classCode))
+        && incoming().teacherId == get(/databases/$(database)/documents/classes/$(incoming().classCode)).data.ownerId;
+      allow update: if isVerifiedUser()
+        && isValidId(progressId)
+        && isValidStudentProgress(incoming())
+        && incoming().progressId == existing().progressId
+        && incoming().ownerId == existing().ownerId
+        && incoming().teacherId == existing().teacherId
+        && incoming().classCode == existing().classCode
+        && incoming().schoolCode == existing().schoolCode
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin() ||
+          (
+            existing().ownerId == request.auth.uid
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'name', 'lastStoryId', 'completedStories', 'quizResults',
+              'dictationRecords', 'checkpointExams', 'pronunciationResults', 'updatedAt'
+            ])
+          )
+        );
+      allow delete: if isVerifiedUser()
+        && isValidId(progressId)
+        && (existing().ownerId == request.auth.uid || existing().teacherId == request.auth.uid || isAdmin());
+    }
+  }
+}

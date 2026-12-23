@@ -1,0 +1,767 @@
+<!DOCTYPE html><html lang="mn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading.mn — Нэгдсэн хяналт (Гар утас)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d2bde8f7838fce72===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#2563EB',
+        'brand-blue-hover': '#1D4ED8',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#495C95',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACBFFF',
+        'light-on-secondary-container': '#394C84',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#121C2A',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D0DBED',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E6EEFF',
+        'light-surface-container-high': '#DEE9FC',
+        'light-surface-container-highest': '#D9E3F6',
+        'light-on-surface': '#121C2A',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#27313F',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#091421',
+        'dark-on-background': '#D9E3F6',
+        'dark-surface': '#091421',
+        'dark-surface-dim': '#091421',
+        'dark-surface-bright': '#303A48',
+        'dark-surface-container-lowest': '#050F1C',
+        'dark-surface-container-low': '#121C2A',
+        'dark-surface-container': '#16202E',
+        'dark-surface-container-high': '#212B39',
+        'dark-surface-container-highest': '#2B3544',
+        'dark-on-surface': '#D9E3F6',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#D9E3F6',
+        'dark-inverse-on-surface': '#27313F',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'card-pad': '20px',
+        'xl': '24px',
+        'section': '32px',
+        'page-y': '40px',
+      },
+      fontFamily: {
+        'display': ['"Brygada 1918"', 'sans-serif'],
+        'headline': ['"Brygada 1918"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Brygada+1918:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Shared Mobile App Header -->
+    <header class="w-full border-b border-light-outline-variant/50 bg-light-surface-container-lowest">
+      <div class="w-full max-w-md mx-auto px-md py-sm flex flex-col gap-sm">
+        <div class="flex items-center justify-between">
+          <a href="../class-onboarding-mobile/ClassEntryMobile.html" class="flex items-center gap-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <span class="material-symbols-outlined text-title-lg text-brand-blue" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">reading.mn</span>
+          </a>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary bg-light-surface-container-low px-sm py-xs rounded-full border border-light-outline-variant/50">Гар утас</span>
+        </div>
+        <nav aria-label="Үндсэн цэс" class="flex items-center gap-xs overflow-x-auto pb-xs">
+          <a href="../class-onboarding-mobile/ClassEntryMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ангид элсэх</span>
+          </a>
+          <a href="../levels-curriculum-mobile/LevelsCurriculumMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Түвшин ба Эхүүд</span>
+          </a>
+          <a href="../reading-practice-mobile/ReadingPracticeMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Унших дасгал</span>
+          </a>
+          <a href="../class-progress-mobile/ClassProgressMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ангийн явц</span>
+          </a>
+          <a href="../teacher-dashboard-mobile/TeacherDashboardMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Багшийн самбар</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-md mx-auto px-md py-lg flex flex-col gap-lg">
+      <!-- Page Header -->
+      <section class="flex flex-col gap-sm">
+        <span data-design-text-token="label-sm" class="self-start font-label text-label-sm text-light-primary bg-light-surface-container-low border border-light-outline-variant/60 px-sm py-xs rounded-full">
+          Платформын нэгдсэн тайлан
+        </span>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile text-light-on-surface">
+          Сургууль, багш ба сурагчид
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          Аймаг, сум, дүүрэг бүрээр бүртгэлтэй сургуулиуд, багш болон сурагчдын тоо.
+        </p>
+      </section>
+
+      <!-- Compact 2x2 KPI Grid -->
+      <section class="grid grid-cols-2 gap-sm">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Сургууль</span>
+          <span id="kpi-schools" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-on-surface tabular-nums">0</span>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Багш</span>
+          <span id="kpi-teachers" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-primary tabular-nums">0</span>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Сурагч</span>
+          <span id="kpi-students" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-on-surface tabular-nums">0</span>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Аймаг / Хот</span>
+          <span id="kpi-aimags" data-design-text-token="title-lg" class="font-mono text-title-lg text-success tabular-nums">0</span>
+        </article>
+      </section>
+
+      <!-- Filters & Schools List -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-md">
+        <div class="flex flex-col gap-sm">
+          <select id="filter-aimag" aria-label="Аймаг эсвэл хотоор шүүх" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+            <option value="ALL">Бүх аймаг / хот</option>
+          </select>
+
+          <div class="relative w-full">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-md top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+            <input id="school-search" type="search" placeholder="Сургууль, сум, багшаар хайх..." class="w-full pl-xl pr-md py-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+          </div>
+        </div>
+
+        <div id="schools-card-list" class="flex flex-col gap-sm">
+        </div>
+      </section>
+
+      <!-- Per-Class Comparison Report -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-md">
+        <div class="flex flex-col gap-xs">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+            Анги тус бүрийн тайлан
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Анги бүрийн дундаж уншсан эх болон тестийн гүйцэтгэл.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-xs">
+          <select id="report-school-filter" aria-label="Сургуулиар ангийн тайлан шүүх" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+            <option value="ALL">Бүх сургуулийн ангиуд</option>
+          </select>
+          <button id="copy-report-btn" type="button" class="w-full inline-flex items-center justify-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">content_copy</span>
+            <span id="copy-report-label" data-design-text-token="label-lg" class="font-label text-label-lg">Тайлан хуулах</span>
+          </button>
+        </div>
+
+        <div id="class-reports-list" class="flex flex-col gap-sm">
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- School Detail Modal -->
+  <div id="school-detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-school-name" class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-md">
+    <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-lg w-full max-w-md p-md flex flex-col gap-md">
+      <header class="flex items-start justify-between gap-sm border-b border-light-outline-variant/50 pb-sm">
+        <div class="flex flex-col gap-xs">
+          <span id="modal-school-location" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">
+            Улаанбаатар · Сүхбаатар дүүрэг
+          </span>
+          <h2 id="modal-school-name" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+            Сургуулийн нэр
+          </h2>
+        </div>
+        <button id="modal-close-x" type="button" aria-label="Цонх хаах" class="p-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="grid grid-cols-3 gap-sm">
+        <div class="p-sm rounded bg-light-surface-container-low border border-light-outline-variant/40 flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Код</span>
+          <span id="modal-school-code" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">SCH-2026</span>
+        </div>
+        <div class="p-sm rounded bg-light-surface-container-low border border-light-outline-variant/40 flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Багш</span>
+          <span id="modal-teacher-count" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">4</span>
+        </div>
+        <div class="p-sm rounded bg-light-surface-container-low border border-light-outline-variant/40 flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Сурагч</span>
+          <span id="modal-student-count" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">128</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-xs">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+          Бүртгэлтэй багш нар ба ангиуд
+        </span>
+        <div id="modal-teachers-list" class="flex flex-col gap-xs">
+        </div>
+      </div>
+
+      <footer class="flex justify-end pt-sm border-t border-light-outline-variant/50">
+        <button id="modal-close-btn" type="button" class="px-lg py-sm rounded bg-brand-blue hover:bg-brand-blue-hover text-light-on-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Хаах</span>
+        </button>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const SCHOOL_KEY = "readingmn_teacher_school";
+      const REGISTRY_KEY = "readingmn_schools_registry";
+      const PROGRESS_PREFIX = "readingmn_progress_";
+
+      const DEMO_SCHOOLS = [];
+
+      function countLiveStudentsBySchool() {
+        const counts = {};
+        try {
+          for (let i = 0; i < localStorage.length; i++) {
+            const key = localStorage.key(i);
+            if (!key || !key.startsWith(PROGRESS_PREFIX)) continue;
+            const rec = JSON.parse(localStorage.getItem(key) || "null");
+            if (rec && rec.schoolCode) {
+              const sc = rec.schoolCode.toUpperCase();
+              counts[sc] = (counts[sc] || 0) + 1;
+            }
+          }
+        } catch (e) {}
+        return counts;
+      }
+
+      function collectSchools() {
+        const liveCounts = countLiveStudentsBySchool();
+        const map = new Map();
+
+        try {
+          const regRaw = localStorage.getItem(REGISTRY_KEY);
+          if (regRaw) {
+            const reg = JSON.parse(regRaw);
+            if (Array.isArray(reg)) {
+              reg.forEach(function (entry) {
+                if (!entry || !entry.schoolCode) return;
+                const sc = entry.schoolCode.toUpperCase();
+                const existing = map.get(sc);
+                const clsLabels = Array.isArray(entry.classes)
+                  ? entry.classes.map(function (c) { return c.className + " (" + c.classCode + ")"; })
+                  : [];
+
+                if (existing) {
+                  existing.aimag = entry.aimag || existing.aimag;
+                  existing.soum = entry.soum || existing.soum;
+                  existing.schoolName = entry.schoolName || existing.schoolName;
+                  if (entry.teacherName) {
+                    const tIdx = existing.teachers.findIndex(function (t) {
+                      return t.teacherName.toLowerCase() === entry.teacherName.toLowerCase();
+                    });
+                    if (tIdx >= 0) {
+                      existing.teachers[tIdx].classes = clsLabels;
+                    } else {
+                      existing.teachers.push({ teacherName: entry.teacherName, classes: clsLabels });
+                    }
+                  }
+                  if (liveCounts[sc]) existing.studentCount = Math.max(existing.studentCount, liveCounts[sc]);
+                } else {
+                  map.set(sc, {
+                    aimag: entry.aimag || "Улаанбаатар",
+                    soum: entry.soum || "Сүхбаатар дүүрэг",
+                    schoolName: entry.schoolName || "Бүртгэлтэй сургууль",
+                    schoolCode: sc,
+                    teachers: entry.teacherName ? [{ teacherName: entry.teacherName, classes: clsLabels }] : [],
+                    studentCount: liveCounts[sc] || 0
+                  });
+                }
+              });
+            }
+          }
+
+          const activeRaw = localStorage.getItem(SCHOOL_KEY);
+          if (activeRaw) {
+            const active = JSON.parse(activeRaw);
+            if (active && active.schoolCode) {
+              const sc = active.schoolCode.toUpperCase();
+              if (!map.has(sc)) {
+                const clsLabels = Array.isArray(active.classes)
+                  ? active.classes.map(function (c) { return c.className + " (" + c.classCode + ")"; })
+                  : [];
+                map.set(sc, {
+                  aimag: active.aimag || "Улаанбаатар",
+                  soum: active.soum || "Сүхбаатар дүүрэг",
+                  schoolName: active.schoolName || "Бүртгэлтэй сургууль",
+                  schoolCode: sc,
+                  teachers: active.teacherName ? [{ teacherName: active.teacherName, classes: clsLabels }] : [],
+                  studentCount: liveCounts[sc] || 0
+                });
+              }
+            }
+          }
+        } catch (e) {}
+
+        return Array.from(map.values());
+      }
+
+      const listEl = document.getElementById("schools-card-list");
+      const filterAimagEl = document.getElementById("filter-aimag");
+      const searchInputEl = document.getElementById("school-search");
+      const reportSchoolFilterEl = document.getElementById("report-school-filter");
+      const classReportsListEl = document.getElementById("class-reports-list");
+
+      const kpiSchoolsEl = document.getElementById("kpi-schools");
+      const kpiTeachersEl = document.getElementById("kpi-teachers");
+      const kpiStudentsEl = document.getElementById("kpi-students");
+      const kpiAimagsEl = document.getElementById("kpi-aimags");
+
+      const modalEl = document.getElementById("school-detail-modal");
+      const modalSchoolLocation = document.getElementById("modal-school-location");
+      const modalSchoolName = document.getElementById("modal-school-name");
+      const modalSchoolCode = document.getElementById("modal-school-code");
+      const modalTeacherCount = document.getElementById("modal-teacher-count");
+      const modalStudentCount = document.getElementById("modal-student-count");
+      const modalTeachersList = document.getElementById("modal-teachers-list");
+      const modalCloseX = document.getElementById("modal-close-x");
+      const modalCloseBtn = document.getElementById("modal-close-btn");
+
+      let allSchools = collectSchools();
+
+      function populateAimagFilter() {
+        const aimags = Array.from(new Set(allSchools.map(function (s) { return s.aimag; }))).sort();
+        filterAimagEl.innerHTML = '<option value="ALL">Бүх аймаг / хот</option>';
+        aimags.forEach(function (a) {
+          const opt = document.createElement("option");
+          opt.value = a;
+          opt.textContent = a;
+          filterAimagEl.appendChild(opt);
+        });
+      }
+
+      function populateReportSchoolFilter() {
+        reportSchoolFilterEl.innerHTML = '<option value="ALL">Бүх сургуулийн ангиуд</option>';
+        allSchools.forEach(function (s) {
+          const opt = document.createElement("option");
+          opt.value = s.schoolCode;
+          opt.textContent = s.schoolName + " (" + s.schoolCode + ")";
+          reportSchoolFilterEl.appendChild(opt);
+        });
+      }
+
+      function collectLiveClassStats() {
+        const stats = {};
+        try {
+          for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (k && k.indexOf(PROGRESS_PREFIX) === 0) {
+              const rec = JSON.parse(localStorage.getItem(k) || "{}");
+              const cc = (rec.classCode || "").toUpperCase().trim();
+              if (!cc) continue;
+              if (!stats[cc]) stats[cc] = { students: 0, totalStories: 0, quizSum: 0, quizCount: 0 };
+              stats[cc].students += 1;
+              const readCount = Array.isArray(rec.completedStories)
+                ? rec.completedStories.length
+                : (rec.storyResults ? Object.keys(rec.storyResults).length : 0);
+              stats[cc].totalStories += readCount;
+              if (rec.quizResults && typeof rec.quizResults === "object") {
+                Object.keys(rec.quizResults).forEach(function (sid) {
+                  const qr = rec.quizResults[sid];
+                  if (qr && qr.total) {
+                    stats[cc].quizSum += Math.round((qr.score / qr.total) * 100);
+                    stats[cc].quizCount += 1;
+                  }
+                });
+              }
+            }
+          }
+        } catch (e) {}
+        return stats;
+      }
+
+      function collectClassReports() {
+        const liveStats = collectLiveClassStats();
+        const rows = [];
+        allSchools.forEach(function (s) {
+          s.teachers.forEach(function (t) {
+            const clsList = Array.isArray(t.classes) ? t.classes : [];
+            clsList.forEach(function (label) {
+              const match = label.match(/^(.+?)\s*\(([^)]+)\)\s*$/);
+              const className = match ? match[1].trim() : label;
+              const classCode = match ? match[2].trim().toUpperCase() : label.toUpperCase();
+              const live = liveStats[classCode];
+              const students = live ? live.students : 0;
+              const avgStories = live && live.students > 0
+                ? Math.min(50, Math.round(live.totalStories / live.students))
+                : 0;
+              const avgQuiz = live && live.quizCount > 0
+                ? Math.round(live.quizSum / live.quizCount)
+                : null;
+
+              rows.push({
+                schoolCode: s.schoolCode,
+                schoolName: s.schoolName,
+                className: className,
+                classCode: classCode,
+                teacherName: t.teacherName,
+                students: students,
+                avgStories: avgStories,
+                avgQuiz: avgQuiz
+              });
+            });
+          });
+        });
+        return rows;
+      }
+
+      const allClassReports = collectClassReports();
+
+      function renderClassReports() {
+        const selectedSchool = reportSchoolFilterEl.value;
+        const filtered = allClassReports.filter(function (r) {
+          return selectedSchool === "ALL" || r.schoolCode === selectedSchool;
+        });
+
+        classReportsListEl.innerHTML = "";
+        if (filtered.length === 0) {
+          const emptyEl = document.createElement("p");
+          emptyEl.setAttribute("data-design-text-token", "body-md");
+          emptyEl.className = "font-body text-body-md text-light-on-surface-variant py-md text-center";
+          emptyEl.textContent = "Хараахан бүртгэлтэй анги алга. Багш нэвтэрч анги үүсгэхэд энд харагдана.";
+          classReportsListEl.appendChild(emptyEl);
+          return;
+        }
+
+        filtered.forEach(function (r) {
+          const pct = Math.min(100, Math.max(0, Math.round((r.avgStories / 50) * 100)));
+          const badgeClass = (r.avgQuiz !== null && r.avgQuiz >= 80)
+            ? "bg-success text-on-success"
+            : "bg-light-surface-container text-light-on-surface";
+
+          const card = document.createElement("div");
+          card.className = "p-md rounded border border-light-outline-variant/60 bg-light-surface-container-low/40 flex flex-col gap-xs";
+          card.innerHTML =
+            '<div class="flex items-center justify-between gap-sm">' +
+              '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant"></span>' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums"></span>' +
+            '</div>' +
+            '<div class="flex items-center justify-between gap-sm">' +
+              '<span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface"></span>' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-sm py-0.5 rounded-full ' + badgeClass + '"></span>' +
+            '</div>' +
+            '<span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></span>' +
+            '<div class="flex items-center gap-sm pt-xs">' +
+              '<div class="flex-1 h-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/40 overflow-hidden">' +
+                '<div class="h-full bg-light-primary rounded-full" style="width:' + pct + '%"></div>' +
+              '</div>' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface whitespace-nowrap"></span>' +
+            '</div>';
+
+          const spans = card.querySelectorAll("span");
+          spans[0].textContent = r.schoolName;
+          spans[1].textContent = r.classCode;
+          spans[2].textContent = r.className;
+          spans[3].textContent = r.avgQuiz !== null ? r.avgQuiz + "%" : "—";
+          spans[4].textContent = r.teacherName + " · " + r.students + " сурагч";
+          spans[5].textContent = r.avgStories + " / 50 эх";
+
+          classReportsListEl.appendChild(card);
+        });
+      }
+
+      function openSchoolModal(school) {
+        modalSchoolLocation.textContent = school.aimag + " · " + school.soum;
+        modalSchoolName.textContent = school.schoolName;
+        modalSchoolCode.textContent = school.schoolCode;
+        modalTeacherCount.textContent = String(school.teachers.length);
+        modalStudentCount.textContent = String(school.studentCount);
+
+        modalTeachersList.innerHTML = "";
+        school.teachers.forEach(function (t) {
+          const row = document.createElement("div");
+          row.className = "p-sm rounded bg-light-surface-container-low/60 border border-light-outline-variant/50 flex flex-col gap-xs";
+          const classesText = Array.isArray(t.classes) && t.classes.length > 0 ? t.classes.join(", ") : "Анги үүсгээгүй";
+          row.innerHTML =
+            '<span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface"></span>' +
+            '<span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></span>';
+          const spans = row.querySelectorAll("span");
+          spans[0].textContent = t.teacherName;
+          spans[1].textContent = classesText;
+          modalTeachersList.appendChild(row);
+        });
+
+        modalEl.hidden = false;
+      }
+
+      function closeSchoolModal() {
+        modalEl.hidden = true;
+      }
+
+      modalCloseX.addEventListener("click", closeSchoolModal);
+      modalCloseBtn.addEventListener("click", closeSchoolModal);
+      modalEl.addEventListener("click", function (e) {
+        if (e.target === modalEl) closeSchoolModal();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !modalEl.hidden) closeSchoolModal();
+      });
+
+      function renderSchools() {
+        const aimagFilter = filterAimagEl.value;
+        const q = searchInputEl.value.trim().toLowerCase();
+
+        const filtered = allSchools.filter(function (s) {
+          if (aimagFilter !== "ALL" && s.aimag !== aimagFilter) return false;
+          if (!q) return true;
+          const teacherNames = s.teachers.map(function (t) { return t.teacherName.toLowerCase(); }).join(" ");
+          return (
+            s.aimag.toLowerCase().includes(q) ||
+            s.soum.toLowerCase().includes(q) ||
+            s.schoolName.toLowerCase().includes(q) ||
+            s.schoolCode.toLowerCase().includes(q) ||
+            teacherNames.includes(q)
+          );
+        });
+
+        let totalTeachers = 0;
+        let totalStudents = 0;
+        const aimagSet = new Set();
+
+        allSchools.forEach(function (s) {
+          totalTeachers += s.teachers.length;
+          totalStudents += s.studentCount;
+          aimagSet.add(s.aimag);
+        });
+
+        kpiSchoolsEl.textContent = String(allSchools.length);
+        kpiTeachersEl.textContent = String(totalTeachers);
+        kpiStudentsEl.textContent = String(totalStudents);
+        kpiAimagsEl.textContent = String(aimagSet.size);
+
+        listEl.innerHTML = "";
+        if (filtered.length === 0) {
+          const emptyEl = document.createElement("p");
+          emptyEl.setAttribute("data-design-text-token", "body-md");
+          emptyEl.className = "font-body text-body-md text-light-on-surface-variant py-md text-center";
+          emptyEl.textContent = allSchools.length === 0
+            ? "Хараахан бүртгэлтэй сургууль алга. Багшийн самбараас сургуулиараа нэвтэрч бүртгэл үүсгэнэ үү."
+            : "Хайлтад тохирох сургууль олдсонгүй.";
+          listEl.appendChild(emptyEl);
+          return;
+        }
+
+        filtered.forEach(function (s) {
+          const totalClasses = s.teachers.reduce(function (sum, t) {
+            return sum + (Array.isArray(t.classes) ? t.classes.length : 0);
+          }, 0);
+
+          const card = document.createElement("button");
+          card.type = "button";
+          card.className = "w-full text-left p-md rounded border border-light-outline-variant/60 bg-light-surface-container-low/40 hover:bg-light-surface-container-low flex flex-col gap-xs transition-colors duration-state-change";
+          card.innerHTML =
+            '<div class="flex items-center justify-between gap-sm">' +
+              '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant"></span>' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums"></span>' +
+            '</div>' +
+            '<div class="flex items-center justify-between gap-sm">' +
+              '<span data-design-text-token="title-md" class="font-title text-title-md text-light-primary"></span>' +
+              '<span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>' +
+            '</div>' +
+            '<div class="flex flex-wrap items-center gap-sm pt-xs">' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-sm py-0.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/50 text-light-on-surface"></span>' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-sm py-0.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/50 text-light-on-surface"></span>' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-sm py-0.5 rounded-full bg-success text-on-success"></span>' +
+            '</div>';
+
+          const spans = card.querySelectorAll("span");
+          spans[0].textContent = s.aimag + " · " + s.soum;
+          spans[1].textContent = s.schoolCode;
+          spans[2].textContent = s.schoolName;
+          spans[4].textContent = s.teachers.length + " багш";
+          spans[5].textContent = totalClasses + " анги";
+          spans[6].textContent = s.studentCount + " сурагч";
+
+          card.addEventListener("click", function () {
+            openSchoolModal(s);
+          });
+
+          listEl.appendChild(card);
+        });
+      }
+
+      populateAimagFilter();
+      populateReportSchoolFilter();
+      renderSchools();
+      renderClassReports();
+
+      function copyReportToClipboard() {
+        const selectedSchool = reportSchoolFilterEl.value;
+        const filtered = allClassReports.filter(function (r) {
+          return selectedSchool === "ALL" || r.schoolCode === selectedSchool;
+        });
+        const header = ["Сургууль", "Анги", "Ангийн код", "Багш", "Сурагч", "Дундаж уншлага", "Тест дундаж"].join("\t");
+        const lines = filtered.map(function (r) {
+          return [
+            r.schoolName,
+            r.className,
+            r.classCode,
+            r.teacherName,
+            r.students,
+            r.avgStories + " / 50",
+            r.avgQuiz !== null ? r.avgQuiz + "%" : "—"
+          ].join("\t");
+        });
+        const tsv = [header].concat(lines).join("\n");
+        const labelEl = document.getElementById("copy-report-label");
+
+        function showCopied() {
+          if (!labelEl) return;
+          labelEl.textContent = "Хуулагдлаа ✓";
+          setTimeout(function () {
+            labelEl.textContent = "Тайлан хуулах";
+          }, 2000);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(tsv).then(showCopied).catch(function () {
+            showCopied();
+          });
+        } else {
+          const ta = document.createElement("textarea");
+          ta.value = tsv;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta);
+          showCopied();
+        }
+      }
+
+      const copyReportBtnEl = document.getElementById("copy-report-btn");
+      if (copyReportBtnEl) {
+        copyReportBtnEl.addEventListener("click", copyReportToClipboard);
+      }
+
+      filterAimagEl.addEventListener("change", renderSchools);
+      searchInputEl.addEventListener("input", renderSchools);
+      reportSchoolFilterEl.addEventListener("change", renderClassReports);
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,925 @@
+<!DOCTYPE html><html lang="mn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading.mn — Нэвтрэх ба Ангийн код</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d2bde8f7838fce72===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#2563EB',
+        'brand-blue-hover': '#1D4ED8',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#495C95',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACBFFF',
+        'light-on-secondary-container': '#394C84',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#121C2A',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D0DBED',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E6EEFF',
+        'light-surface-container-high': '#DEE9FC',
+        'light-surface-container-highest': '#D9E3F6',
+        'light-on-surface': '#121C2A',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#27313F',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#091421',
+        'dark-on-background': '#D9E3F6',
+        'dark-surface': '#091421',
+        'dark-surface-dim': '#091421',
+        'dark-surface-bright': '#303A48',
+        'dark-surface-container-lowest': '#050F1C',
+        'dark-surface-container-low': '#121C2A',
+        'dark-surface-container': '#16202E',
+        'dark-surface-container-high': '#212B39',
+        'dark-surface-container-highest': '#2B3544',
+        'dark-on-surface': '#D9E3F6',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#D9E3F6',
+        'dark-inverse-on-surface': '#27313F',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'card-pad': '20px',
+        'xl': '24px',
+        'section': '32px',
+        'page-y': '40px',
+      },
+      fontFamily: {
+        'display': ['"Brygada 1918"', 'sans-serif'],
+        'headline': ['"Brygada 1918"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Brygada+1918:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Shared Mobile App Header -->
+    <header class="w-full border-b border-light-outline-variant/50 bg-light-surface-container-lowest">
+      <div class="w-full max-w-md mx-auto px-md py-sm flex flex-col gap-sm">
+        <div class="flex items-center justify-between">
+          <a href="ClassEntryMobile.html" class="flex items-center gap-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <span class="material-symbols-outlined text-title-lg text-brand-blue" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">reading.mn</span>
+          </a>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary bg-light-surface-container-low px-sm py-xs rounded-full border border-light-outline-variant/50">Гар утас</span>
+        </div>
+        <nav aria-label="Үндсэн цэс" class="flex items-center gap-xs overflow-x-auto pb-xs">
+          <a href="ClassEntryMobile.html" aria-current="page" class="shrink-0 px-sm py-xs rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant/60">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ангид элсэх</span>
+          </a>
+          <a href="../levels-curriculum-mobile/LevelsCurriculumMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Түвшин ба Эхүүд</span>
+          </a>
+          <a href="../reading-practice-mobile/ReadingPracticeMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Унших дасгал</span>
+          </a>
+          <a href="../class-progress-mobile/ClassProgressMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ангийн явц</span>
+          </a>
+          <a href="../teacher-dashboard-mobile/TeacherDashboardMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Багшийн самбар</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Mobile Entry Content -->
+    <main class="flex-1 w-full max-w-md mx-auto px-md py-lg flex flex-col gap-lg">
+      <!-- Compact Mobile Welcome + Illustration -->
+      <section class="flex flex-col gap-md">
+        <div class="flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="self-start font-label text-label-sm text-light-primary bg-light-surface-container-low border border-light-outline-variant/60 px-sm py-xs rounded-full">
+            Унших ба Цээж бичгийн платформ
+          </span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile text-light-on-surface text-balance">
+            Ангийн кодоор элсэж, унших аяллаа эхлүүлээрэй
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Багш ангийн код үүсгэн сурагчдадаа өгнө. Сурагчид кодоороо бүртгүүлэн ангидаа орж, дасгал болон ангийн явцаа хянана.
+          </p>
+        </div>
+
+        <figure class="w-full overflow-hidden rounded-md border border-light-outline-variant/40 bg-light-surface-container-lowest shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVkl5vwOYjwnSYd-qAaiioLjCWXFZfvNuzoS8GgXuH2ZEgo146xjkQW-FAAyigigZZUs5z86n4YaB9Yv2olLDcG_jeG39zIrYD_YU4sSrF1ObpEQct5APa9aJb60JLD3tWpRVFZ271zd1yK8hvjvfWPzd4uj93ho4DFJ72xgTTPxEVVNK4y1dxT_qxAEZNPeJqEFUHHwGE20byVsHlyor-d5sMu3Q00JLLSqxixqKrcXqoxo_PwkIxViI" alt="Reading.mn уншлагын орчин" class="w-full h-40 object-cover" data-stitch-original-src="34aae456ab840f0c===../../uploads/gemini_generated_image_234181af193eb443-359023.jpg">
+        </figure>
+      </section>
+
+      <!-- Role Switcher & Onboarding Card -->
+      <section data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest text-light-on-surface rounded-md p-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-md">
+        <!-- Role Tabs -->
+        <div role="tablist" aria-label="Үүрэг сонгох" class="grid grid-cols-2 gap-sm p-xs bg-light-surface-container-low rounded border border-light-outline-variant/50">
+          <button id="tab-student" role="tab" aria-selected="true" type="button" class="flex items-center justify-center gap-xs py-sm px-md rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Сурагч элсэх</span>
+          </button>
+          <button id="tab-teacher" role="tab" aria-selected="false" type="button" class="flex items-center justify-center gap-xs py-sm px-md rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Багш код үүсгэх</span>
+          </button>
+        </div>
+
+        <!-- Student Panel (Register / Login & Resume) -->
+        <div id="panel-student" class="flex flex-col gap-lg">
+          <div class="flex flex-wrap items-center justify-between gap-sm">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Сурагчийн нэвтрэлт
+            </h2>
+            <div class="inline-flex p-xs bg-light-surface-container-low rounded border border-light-outline-variant/50">
+              <button id="mode-register-btn" type="button" class="px-sm py-xs rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-label text-label-sm transition-colors duration-state-change">
+                Шинэ бүртгэл
+              </button>
+              <button id="mode-login-btn" type="button" class="px-sm py-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change">
+                Нэвтрэх
+              </button>
+            </div>
+          </div>
+
+          <p id="student-mode-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Анх удаа орж байгаа бол багшаасаа авсан сургуулийн код болон ангийн кодоор бүртгүүлээрэй.
+          </p>
+
+          <form id="student-auth-form" class="flex flex-col gap-md">
+            <div class="flex flex-col gap-xs">
+              <label for="student-name" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                Сурагчийн нэр
+              </label>
+              <input id="student-name" type="text" required placeholder="Жишээ: Бат-Эрдэнэ Болд" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+            </div>
+
+            <div id="student-school-code-group" class="flex flex-col gap-xs">
+              <label for="student-school-code" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                Сургуулийн код
+              </label>
+              <input id="student-school-code" type="text" required value="SCH-2026" placeholder="SCH-2026" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-md uppercase tracking-wider px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+            </div>
+
+            <div class="flex flex-col gap-xs">
+              <label for="student-code" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                Ангийн код
+              </label>
+              <input id="student-code" type="text" required value="MN-4A26" placeholder="MN-4A26" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-md uppercase tracking-wider px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+            </div>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-sm bg-brand-blue hover:bg-brand-blue-hover active:bg-light-primary text-light-on-primary rounded px-lg py-md transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">login</span>
+              <span id="student-submit-label" data-design-text-token="label-lg" class="font-label text-label-lg">Бүртгүүлж ангид элсэх</span>
+            </button>
+          </form>
+
+          <div id="student-join-feedback" hidden class="p-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-sm">
+            <div class="flex items-start gap-sm">
+              <span class="material-symbols-outlined text-title-lg text-success shrink-0" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col gap-xs">
+                <span id="student-join-msg" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"></span>
+                <span id="student-progress-summary" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant"></span>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-sm pt-xs">
+              <a id="resume-practice-link" href="../reading-practice/ReadingPractice.html" class="px-md py-xs rounded bg-brand-blue hover:bg-brand-blue-hover text-light-on-primary font-label text-label-sm transition-colors duration-state-change">Дасгалаа үргэлжлүүлэх</a>
+              <a href="../levels-curriculum/LevelsCurriculum.html" class="px-md py-xs rounded bg-light-surface-container-lowest hover:bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-sm transition-colors duration-state-change">Түвшин харах</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teacher Auth & Class Creation Panel -->
+        <div id="panel-teacher" hidden class="flex flex-col gap-lg">
+          <!-- Step 1: Teacher Register / Login -->
+          <div id="teacher-auth-section" class="flex flex-col gap-lg">
+            <div class="flex flex-wrap items-center justify-between gap-sm">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                Багшийн нэвтрэлт
+              </h2>
+              <div class="inline-flex p-xs bg-light-surface-container-low rounded border border-light-outline-variant/50">
+                <button id="teacher-mode-register-btn" type="button" class="px-sm py-xs rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-label text-label-sm transition-colors duration-state-change">
+                  Шинэ сургууль
+                </button>
+                <button id="teacher-mode-login-btn" type="button" class="px-sm py-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change">
+                  Сургуулиар нэвтрэх
+                </button>
+              </div>
+            </div>
+
+            <p id="teacher-mode-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Сургуулиа бүртгүүлж нэвтэрсний дараа ангиа үүсгэж, сурагчдадаа өгөх кодоо авна уу.
+            </p>
+
+            <!-- Mode A: Register New School & Teacher -->
+            <form id="teacher-register-form" class="flex flex-col gap-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+                <div class="flex flex-col gap-xs">
+                  <label for="teacher-aimag" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    Аймаг / Хот
+                  </label>
+                  <input id="teacher-aimag" type="text" list="aimag-options" required placeholder="Жишээ: Улаанбаатар" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                  <datalist id="aimag-options">
+                    <option value="Улаанбаатар"></option>
+                    <option value="Архангай"></option>
+                    <option value="Баян-Өлгий"></option>
+                    <option value="Баянхонгор"></option>
+                    <option value="Булган"></option>
+                    <option value="Говь-Алтай"></option>
+                    <option value="Говьсүмбэр"></option>
+                    <option value="Дархан-Уул"></option>
+                    <option value="Дорноговь"></option>
+                    <option value="Дорнод"></option>
+                    <option value="Дундговь"></option>
+                    <option value="Завхан"></option>
+                    <option value="Орхон"></option>
+                    <option value="Өвөрхангай"></option>
+                    <option value="Өмнөговь"></option>
+                    <option value="Сүхбаатар"></option>
+                    <option value="Сэлэнгэ"></option>
+                    <option value="Төв"></option>
+                    <option value="Увс"></option>
+                    <option value="Ховд"></option>
+                    <option value="Хөвсгөл"></option>
+                    <option value="Хэнтий"></option>
+                  </datalist>
+                </div>
+
+                <div class="flex flex-col gap-xs">
+                  <label for="teacher-soum" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    Сум / Дүүрэг
+                  </label>
+                  <input id="teacher-soum" type="text" required placeholder="Жишээ: Сүхбаатар дүүрэг" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+                <div class="flex flex-col gap-xs">
+                  <label for="school-name" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    Сургуулийн нэр
+                  </label>
+                  <input id="school-name" type="text" required placeholder="Жишээ: Нийслэлийн 1-р сургууль" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </div>
+
+                <div class="flex flex-col gap-xs">
+                  <label for="teacher-name" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    Багшийн нэр
+                  </label>
+                  <input id="teacher-name" type="text" required placeholder="Жишээ: Сарантуяа Д." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </div>
+              </div>
+
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-sm bg-brand-blue hover:bg-brand-blue-hover active:bg-light-primary text-light-on-primary rounded px-lg py-md transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">domain_add</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Сургууль бүртгэж нэвтрэх</span>
+              </button>
+            </form>
+
+            <!-- Mode B: Login with Existing School -->
+            <form id="teacher-login-form" hidden class="flex flex-col gap-md">
+              <div class="flex flex-col gap-xs">
+                <label for="teacher-login-school" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                  Сургуулийн код эсвэл нэр
+                </label>
+                <input id="teacher-login-school" type="text" required placeholder="Жишээ: SCH-2026 эсвэл 1-р сургууль" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <label for="teacher-login-name" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                  Багшийн нэр
+                </label>
+                <input id="teacher-login-name" type="text" required placeholder="Жишээ: Сарантуяа Д." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+              </div>
+
+              <div id="teacher-login-error" hidden class="p-sm rounded bg-light-error-container text-light-on-error-container font-body text-body-md"></div>
+
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-sm bg-brand-blue hover:bg-brand-blue-hover active:bg-light-primary text-light-on-primary rounded px-lg py-md transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">login</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Сургуулиар нэвтрэх</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Step 2: Logged-in Teacher Workspace (Create Class & Manage Codes) -->
+          <div id="teacher-workspace-section" hidden class="flex flex-col gap-lg">
+            <!-- Logged-in School & Teacher Banner -->
+            <div class="p-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-sm">
+              <div class="flex flex-wrap items-start justify-between gap-sm">
+                <div class="flex flex-col gap-0.5">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Нэвтэрсэн багш</span>
+                  <h2 id="logged-school-name" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface"></h2>
+                  <span id="logged-teacher-meta" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></span>
+                </div>
+                <button id="teacher-logout-btn" type="button" class="inline-flex items-center gap-xs px-sm py-xs bg-light-surface-container-lowest hover:bg-light-surface-container border border-light-outline-variant rounded text-light-on-surface transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm">Гарах</span>
+                </button>
+              </div>
+
+              <div class="pt-xs border-t border-light-outline-variant/50 flex flex-wrap items-center justify-between gap-sm">
+                <div class="flex items-center gap-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Сургуулийн код:</span>
+                  <span id="generated-school-code" data-design-text-token="title-md" class="font-mono text-title-md text-light-primary tabular-nums"></span>
+                </div>
+                <button id="copy-school-code-btn" type="button" class="inline-flex items-center gap-xs px-sm py-xs bg-light-surface-container-lowest hover:bg-light-surface-container border border-light-outline-variant rounded text-light-on-surface transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                  <span id="copy-school-label" data-design-text-token="label-sm" class="font-label text-label-sm">Хуулах</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Create New Class Form -->
+            <form id="teacher-create-class-form" class="flex flex-col gap-md">
+              <div class="flex flex-col gap-xs">
+                <label for="class-name" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                  Шинэ анги үүсгэх
+                </label>
+                <div class="flex flex-col gap-sm">
+                  <input id="class-name" type="text" required placeholder="Жишээ: 4А анги — Англи хэлний уншлага" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-md py-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                  <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-xs bg-brand-blue hover:bg-brand-blue-hover active:bg-light-primary text-light-on-primary rounded px-lg py-sm transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Анги үүсгэх</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Active Class Code Box -->
+            <div id="generated-code-box" hidden class="p-md rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-sm">
+              <div class="flex flex-col">
+                <span id="generated-class-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Идэвхтэй ангийн код</span>
+                <span id="generated-code-text" data-design-text-token="title-md" class="font-mono text-title-md text-light-primary tabular-nums"></span>
+              </div>
+              <button id="copy-entry-code-btn" type="button" class="inline-flex items-center gap-xs px-sm py-xs bg-light-surface-container-lowest hover:bg-light-surface-container border border-light-outline-variant rounded text-light-on-surface transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                <span id="copy-entry-label" data-design-text-token="label-sm" class="font-label text-label-sm">Хуулах</span>
+              </button>
+            </div>
+
+            <!-- Teacher's Created Classes List -->
+            <div class="flex flex-col gap-sm pt-sm border-t border-light-outline-variant/50">
+              <div class="flex flex-wrap items-center justify-between gap-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+                  Миний үүсгэсэн ангиуд (дарж идэвхжүүлнэ үү)
+                </span>
+                <div class="flex items-center gap-md">
+                  <a href="../admin-overview-mobile/AdminOverviewMobile.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary hover:underline">
+                    Сургуулиудын тайлан →
+                  </a>
+                  <a href="../teacher-dashboard-mobile/TeacherDashboardMobile.html" class="font-label text-label-sm text-light-primary hover:underline">
+                    Багшийн самбар →
+                  </a>
+                </div>
+              </div>
+              <div id="teacher-classes-list" class="flex flex-col gap-xs"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const SCHOOL_KEY = "readingmn_teacher_school";
+      const tabStudent = document.getElementById("tab-student");
+      const tabTeacher = document.getElementById("tab-teacher");
+      const panelStudent = document.getElementById("panel-student");
+      const panelTeacher = document.getElementById("panel-teacher");
+
+      const modeRegisterBtn = document.getElementById("mode-register-btn");
+      const modeLoginBtn = document.getElementById("mode-login-btn");
+      const studentModeDesc = document.getElementById("student-mode-desc");
+      const schoolCodeGroup = document.getElementById("student-school-code-group");
+      const schoolCodeInput = document.getElementById("student-school-code");
+      const studentSubmitLabel = document.getElementById("student-submit-label");
+
+      const studentAuthForm = document.getElementById("student-auth-form");
+      const teacherAuthSection = document.getElementById("teacher-auth-section");
+      const teacherWorkspaceSection = document.getElementById("teacher-workspace-section");
+      const teacherModeRegisterBtn = document.getElementById("teacher-mode-register-btn");
+      const teacherModeLoginBtn = document.getElementById("teacher-mode-login-btn");
+      const teacherModeDesc = document.getElementById("teacher-mode-desc");
+      const teacherRegisterForm = document.getElementById("teacher-register-form");
+      const teacherLoginForm = document.getElementById("teacher-login-form");
+      const teacherLoginError = document.getElementById("teacher-login-error");
+      const teacherLogoutBtn = document.getElementById("teacher-logout-btn");
+      const teacherCreateClassForm = document.getElementById("teacher-create-class-form");
+      const teacherClassesList = document.getElementById("teacher-classes-list");
+      const generatedCodeBox = document.getElementById("generated-code-box");
+
+      let studentMode = "register"; // "register" | "login"
+      let teacherAuthMode = "register"; // "register" | "login"
+
+      function setRole(role) {
+        const isStudent = role === "student";
+        tabStudent.setAttribute("aria-selected", String(isStudent));
+        tabTeacher.setAttribute("aria-selected", String(!isStudent));
+        panelStudent.hidden = !isStudent;
+        panelTeacher.hidden = isStudent;
+
+        if (isStudent) {
+          tabStudent.className = "flex items-center justify-center gap-xs py-sm px-md rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm transition-colors duration-state-change";
+          tabTeacher.className = "flex items-center justify-center gap-xs py-sm px-md rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change";
+        } else {
+          tabTeacher.className = "flex items-center justify-center gap-xs py-sm px-md rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm transition-colors duration-state-change";
+          tabStudent.className = "flex items-center justify-center gap-xs py-sm px-md rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change";
+        }
+      }
+
+      function setStudentMode(mode) {
+        studentMode = mode;
+        const isReg = mode === "register";
+        schoolCodeGroup.hidden = !isReg;
+        schoolCodeInput.required = isReg;
+        if (isReg) {
+          modeRegisterBtn.className = "px-sm py-xs rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-label text-label-sm transition-colors duration-state-change";
+          modeLoginBtn.className = "px-sm py-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change";
+          studentModeDesc.textContent = "Анх удаа орж байгаа бол багшаасаа авсан сургуулийн код болон ангийн кодоор бүртгүүлээрэй.";
+          studentSubmitLabel.textContent = "Бүртгүүлж ангид элсэх";
+        } else {
+          modeLoginBtn.className = "px-sm py-xs rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-label text-label-sm transition-colors duration-state-change";
+          modeRegisterBtn.className = "px-sm py-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change";
+          studentModeDesc.textContent = "Өмнө нь бүртгүүлсэн бол өөрийн нэр болон ангийн кодоор нэвтэрч, хадгалагдсан явцаа үргэлжлүүлээрэй.";
+          studentSubmitLabel.textContent = "Нэвтэрч үргэлжлүүлэх";
+        }
+      }
+
+      function setTeacherAuthMode(mode) {
+        teacherAuthMode = mode;
+        const isReg = mode === "register";
+        teacherRegisterForm.hidden = !isReg;
+        teacherLoginForm.hidden = isReg;
+        teacherLoginError.hidden = true;
+        if (isReg) {
+          teacherModeRegisterBtn.className = "px-sm py-xs rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-label text-label-sm transition-colors duration-state-change";
+          teacherModeLoginBtn.className = "px-sm py-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change";
+          teacherModeDesc.textContent = "Сургуулиа бүртгүүлж нэвтэрсний дараа ангиа үүсгэж, сурагчдадаа өгөх кодоо авна уу.";
+        } else {
+          teacherModeLoginBtn.className = "px-sm py-xs rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-label text-label-sm transition-colors duration-state-change";
+          teacherModeRegisterBtn.className = "px-sm py-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change";
+          teacherModeDesc.textContent = "Өмнө нь бүртгүүлсэн сургуулийн код (жишээ: SCH-2026) эсвэл сургуулийн нэрээр нэвтэрнэ үү.";
+        }
+      }
+
+      tabStudent.addEventListener("click", function () { setRole("student"); });
+      tabTeacher.addEventListener("click", function () { setRole("teacher"); });
+      modeRegisterBtn.addEventListener("click", function () { setStudentMode("register"); });
+      modeLoginBtn.addEventListener("click", function () { setStudentMode("login"); });
+      teacherModeRegisterBtn.addEventListener("click", function () { setTeacherAuthMode("register"); });
+      teacherModeLoginBtn.addEventListener("click", function () { setTeacherAuthMode("login"); });
+
+      function getProgressKey(name, classCode) {
+        return "readingmn_progress_" + classCode.toUpperCase() + "_" + name.toLowerCase();
+      }
+
+      function showStudentSession(student) {
+        let saved = null;
+        try {
+          const raw = localStorage.getItem(getProgressKey(student.name, student.classCode));
+          if (raw) saved = JSON.parse(raw);
+        } catch (e) {}
+
+        const completedCount = saved && Array.isArray(saved.completedStories) ? saved.completedStories.length : 0;
+        const lastStoryId = saved && saved.lastStoryId ? saved.lastStoryId : 1;
+
+        document.getElementById("student-join-msg").textContent =
+          student.name + " · " + student.classCode + " анги (" + (student.schoolCode || "SCH-2026") + ")";
+        document.getElementById("student-progress-summary").textContent =
+          completedCount > 0
+            ? "Хадгалагдсан явц: " + completedCount + " / 50 эх дууссан · Сүүлд ажилласан: Story " + lastStoryId
+            : "Шинэ сурагч · Story 1-ээс эхлэхэд бэлэн (явц автоматаар хадгалагдана)";
+        document.getElementById("resume-practice-link").href = "../reading-practice-mobile/ReadingPracticeMobile.html?story=" + lastStoryId;
+        document.getElementById("student-join-feedback").hidden = false;
+      }
+
+      studentAuthForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = document.getElementById("student-name").value.trim();
+        const classCode = document.getElementById("student-code").value.trim().toUpperCase();
+        const schoolCode = studentMode === "register"
+          ? schoolCodeInput.value.trim().toUpperCase()
+          : (function () {
+              try {
+                const existing = JSON.parse(localStorage.getItem(getProgressKey(name, classCode)) || "null");
+                return (existing && existing.schoolCode) || "SCH-2026";
+              } catch (err) {
+                return "SCH-2026";
+              }
+            })();
+
+        const studentSession = { name: name, classCode: classCode, schoolCode: schoolCode };
+        try {
+          localStorage.setItem("readingmn_active_student", JSON.stringify(studentSession));
+          const key = getProgressKey(name, classCode);
+          if (!localStorage.getItem(key)) {
+            localStorage.setItem(key, JSON.stringify({
+              name: name,
+              classCode: classCode,
+              schoolCode: schoolCode,
+              completedStories: [],
+              lastStoryId: 1,
+              quizResults: {},
+              dictationRecords: {}
+            }));
+          }
+        } catch (err) {}
+
+        showStudentSession(studentSession);
+      });
+
+      function randomCode(prefix) {
+        const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+        let suffix = "";
+        for (let i = 0; i < 4; i++) {
+          suffix += chars[Math.floor(Math.random() * chars.length)];
+        }
+        return prefix + "-" + suffix;
+      }
+
+      function getSchoolsRegistry() {
+        const regKey = "readingmn_schools_registry";
+        let registry = [];
+        try {
+          const raw = localStorage.getItem(regKey);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) registry = parsed;
+          }
+        } catch (e) {}
+        if (!registry.some(function (s) { return (s.schoolCode || "").toUpperCase() === "SCH-2026"; })) {
+          registry.unshift({
+            aimag: "Улаанбаатар",
+            soum: "Сүхбаатар дүүрэг",
+            schoolName: "Нийслэлийн 1-р сургууль",
+            schoolCode: "SCH-2026",
+            teacherName: "Сарантуяа Д.",
+            classes: [{ className: "4А анги — Англи хэлний уншлага", classCode: "MN-4A26" }]
+          });
+        }
+        return registry;
+      }
+
+      function loadTeacherData() {
+        try {
+          const raw = localStorage.getItem(SCHOOL_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (!Array.isArray(parsed.classes)) parsed.classes = [];
+            return parsed;
+          }
+        } catch (e) {}
+        return null;
+      }
+
+      function saveTeacherData(data) {
+        try {
+          localStorage.setItem(SCHOOL_KEY, JSON.stringify(data));
+          const regKey = "readingmn_schools_registry";
+          const registry = getSchoolsRegistry();
+          const idx = registry.findIndex(function (s) {
+            return (s.schoolCode || "").toUpperCase() === (data.schoolCode || "").toUpperCase();
+          });
+          const entry = {
+            aimag: data.aimag || "Улаанбаатар",
+            soum: data.soum || "Сүхбаатар дүүрэг",
+            schoolName: data.schoolName,
+            schoolCode: data.schoolCode,
+            teacherName: data.teacherName,
+            classes: data.classes || []
+          };
+          if (idx >= 0) {
+            registry[idx] = entry;
+          } else {
+            registry.push(entry);
+          }
+          localStorage.setItem(regKey, JSON.stringify(registry));
+        } catch (err) {}
+      }
+
+      function renderTeacherView() {
+        const data = loadTeacherData();
+        const isLoggedIn = Boolean(data && data.loggedIn && data.schoolCode);
+        teacherAuthSection.hidden = isLoggedIn;
+        teacherWorkspaceSection.hidden = !isLoggedIn;
+        if (!isLoggedIn) return;
+
+        document.getElementById("logged-school-name").textContent = data.schoolName || "Сургууль";
+        document.getElementById("logged-teacher-meta").textContent =
+          (data.aimag || "") + (data.soum ? ", " + data.soum : "") + " · Багш: " + (data.teacherName || "");
+        document.getElementById("generated-school-code").textContent = data.schoolCode;
+
+        const classes = Array.isArray(data.classes) ? data.classes : [];
+        if (data.classCode && classes.length > 0) {
+          generatedCodeBox.hidden = false;
+          document.getElementById("generated-code-text").textContent = data.classCode;
+          document.getElementById("generated-class-label").textContent =
+            "Идэвхтэй анги: " + (data.className || "");
+        } else {
+          generatedCodeBox.hidden = true;
+        }
+
+        teacherClassesList.innerHTML = "";
+        if (classes.length === 0) {
+          const empty = document.createElement("p");
+          empty.setAttribute("data-design-text-token", "body-md");
+          empty.className = "font-body text-body-md text-light-on-surface-variant p-sm rounded bg-light-surface-container-low border border-light-outline-variant/50";
+          empty.textContent = "Одоогоор анги үүсгээгүй байна. Дээрх хэсэгт ангийн нэрээ оруулж анхны ангиа үүсгэнэ үү.";
+          teacherClassesList.appendChild(empty);
+          return;
+        }
+
+        classes.forEach(function (cls) {
+          const isActive = cls.classCode === data.classCode;
+          const row = document.createElement("div");
+          row.className = isActive
+            ? "w-full p-xs pl-sm rounded border border-light-primary bg-light-surface-container-low flex items-center justify-between gap-sm transition-colors duration-state-change"
+            : "w-full p-xs pl-sm rounded border border-light-outline-variant/60 bg-light-surface-container-lowest hover:bg-light-surface-container-low/60 flex items-center justify-between gap-sm transition-colors duration-state-change";
+
+          const selectBtn = document.createElement("button");
+          selectBtn.type = "button";
+          selectBtn.className = "flex-1 min-w-0 py-xs flex items-center justify-between gap-sm text-left";
+          selectBtn.innerHTML =
+            '<span data-design-text-token="body-md" class="font-body text-body-md ' + (isActive ? "text-light-primary" : "text-light-on-surface") + '"></span>' +
+            '<span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-sm py-0.5 rounded bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-primary shrink-0"></span>';
+
+          const spans = selectBtn.querySelectorAll("span");
+          spans[0].textContent = cls.className + (isActive ? " (Идэвхтэй)" : "");
+          spans[1].textContent = cls.classCode;
+
+          selectBtn.addEventListener("click", function () {
+            const latest = loadTeacherData();
+            latest.className = cls.className;
+            latest.classCode = cls.classCode;
+            saveTeacherData(latest);
+            renderTeacherView();
+          });
+
+          const delBtn = document.createElement("button");
+          delBtn.type = "button";
+          delBtn.setAttribute("aria-label", cls.className + " ангийг устгах");
+          delBtn.title = "Анги устгах";
+          delBtn.className = "shrink-0 p-xs rounded text-light-error hover:bg-light-error-container hover:text-light-on-error-container transition-colors duration-state-change";
+          delBtn.innerHTML = '<span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>';
+
+          delBtn.addEventListener("click", function () {
+            const latest = loadTeacherData();
+            if (!latest) return;
+            latest.classes = (Array.isArray(latest.classes) ? latest.classes : []).filter(function (c) {
+              return (c.classCode || "").toUpperCase() !== (cls.classCode || "").toUpperCase();
+            });
+            if ((latest.classCode || "").toUpperCase() === (cls.classCode || "").toUpperCase()) {
+              const next = latest.classes[0];
+              latest.className = next ? next.className : "";
+              latest.classCode = next ? next.classCode : "";
+            }
+            saveTeacherData(latest);
+            renderTeacherView();
+          });
+
+          row.appendChild(selectBtn);
+          row.appendChild(delBtn);
+          teacherClassesList.appendChild(row);
+        });
+      }
+
+      renderTeacherView();
+
+      teacherRegisterForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const aimag = document.getElementById("teacher-aimag").value.trim();
+        const soum = document.getElementById("teacher-soum").value.trim();
+        const schoolName = document.getElementById("school-name").value.trim();
+        const teacherName = document.getElementById("teacher-name").value.trim();
+
+        const registry = getSchoolsRegistry();
+        let schoolCode = randomCode("SCH");
+        while (registry.some(function (s) { return (s.schoolCode || "").toUpperCase() === schoolCode; })) {
+          schoolCode = randomCode("SCH");
+        }
+
+        const updated = {
+          aimag: aimag,
+          soum: soum,
+          schoolName: schoolName,
+          teacherName: teacherName,
+          schoolCode: schoolCode,
+          className: "",
+          classCode: "",
+          classes: [],
+          loggedIn: true
+        };
+        saveTeacherData(updated);
+        renderTeacherView();
+      });
+
+      teacherLoginForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const query = document.getElementById("teacher-login-school").value.trim();
+        const teacherName = document.getElementById("teacher-login-name").value.trim();
+        const registry = getSchoolsRegistry();
+        const qUpper = query.toUpperCase();
+        const qLower = query.toLowerCase();
+
+        const found = registry.find(function (s) {
+          return (s.schoolCode || "").toUpperCase() === qUpper ||
+            (s.schoolName || "").toLowerCase().indexOf(qLower) !== -1;
+        });
+
+        if (!found) {
+          teacherLoginError.textContent = "Ийм сургууль олдсонгүй. Сургуулийн кодоо шалгах эсвэл 'Шинэ сургууль' хэсгээр бүртгүүлнэ үү.";
+          teacherLoginError.hidden = false;
+          return;
+        }
+
+        teacherLoginError.hidden = true;
+        const classes = Array.isArray(found.classes) ? found.classes.slice() : [];
+        const activeClass = classes[0] || { className: "", classCode: "" };
+        const updated = {
+          aimag: found.aimag || "Улаанбаатар",
+          soum: found.soum || "Сүхбаатар дүүрэг",
+          schoolName: found.schoolName,
+          teacherName: teacherName || found.teacherName,
+          schoolCode: found.schoolCode,
+          className: activeClass.className,
+          classCode: activeClass.classCode,
+          classes: classes,
+          loggedIn: true
+        };
+        saveTeacherData(updated);
+        renderTeacherView();
+      });
+
+      teacherLogoutBtn.addEventListener("click", function () {
+        const current = loadTeacherData();
+        if (current) {
+          current.loggedIn = false;
+          saveTeacherData(current);
+        }
+        renderTeacherView();
+      });
+
+      teacherCreateClassForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const classInput = document.getElementById("class-name");
+        const className = classInput.value.trim();
+        if (!className) return;
+
+        const existing = loadTeacherData();
+        if (!existing || !existing.loggedIn) return;
+
+        const classCode = randomCode("MN");
+        const classes = Array.isArray(existing.classes) ? existing.classes.slice() : [];
+        const alreadyIdx = classes.findIndex(function (c) {
+          return c.className.toLowerCase() === className.toLowerCase();
+        });
+        if (alreadyIdx >= 0) {
+          classes[alreadyIdx].classCode = classCode;
+        } else {
+          classes.push({ className: className, classCode: classCode });
+        }
+
+        existing.className = className;
+        existing.classCode = classCode;
+        existing.classes = classes;
+        saveTeacherData(existing);
+        classInput.value = "";
+        renderTeacherView();
+      });
+
+      function wireCopy(btnId, textId, labelId) {
+        document.getElementById(btnId).addEventListener("click", function () {
+          const code = document.getElementById(textId).textContent;
+          if (navigator.clipboard) {
+            try { navigator.clipboard.writeText(code); } catch (e) {}
+          }
+          const lbl = document.getElementById(labelId);
+          lbl.textContent = "Хуулагдлаа";
+          setTimeout(function () { lbl.textContent = "Хуулах"; }, 1800);
+        });
+      }
+
+      wireCopy("copy-school-code-btn", "generated-school-code", "copy-school-label");
+      wireCopy("copy-entry-code-btn", "generated-code-text", "copy-entry-label");
+
+      // Restore active student session if returning later
+      try {
+        const activeRaw = localStorage.getItem("readingmn_active_student");
+        if (activeRaw) {
+          const activeStudent = JSON.parse(activeRaw);
+          if (activeStudent && activeStudent.name && activeStudent.classCode) {
+            document.getElementById("student-name").value = activeStudent.name;
+            document.getElementById("student-code").value = activeStudent.classCode;
+            if (activeStudent.schoolCode) schoolCodeInput.value = activeStudent.schoolCode;
+            setStudentMode("login");
+            showStudentSession(activeStudent);
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>

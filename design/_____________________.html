@@ -1,0 +1,805 @@
+<!DOCTYPE html><html lang="mn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading.mn — Ангийн сурагчдын явц</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d2bde8f7838fce72===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#2563EB',
+        'brand-blue-hover': '#1D4ED8',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#495C95',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACBFFF',
+        'light-on-secondary-container': '#394C84',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#121C2A',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D0DBED',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E6EEFF',
+        'light-surface-container-high': '#DEE9FC',
+        'light-surface-container-highest': '#D9E3F6',
+        'light-on-surface': '#121C2A',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#27313F',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#091421',
+        'dark-on-background': '#D9E3F6',
+        'dark-surface': '#091421',
+        'dark-surface-dim': '#091421',
+        'dark-surface-bright': '#303A48',
+        'dark-surface-container-lowest': '#050F1C',
+        'dark-surface-container-low': '#121C2A',
+        'dark-surface-container': '#16202E',
+        'dark-surface-container-high': '#212B39',
+        'dark-surface-container-highest': '#2B3544',
+        'dark-on-surface': '#D9E3F6',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#D9E3F6',
+        'dark-inverse-on-surface': '#27313F',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'card-pad': '20px',
+        'xl': '24px',
+        'section': '32px',
+        'page-y': '40px',
+      },
+      fontFamily: {
+        'display': ['"Brygada 1918"', 'sans-serif'],
+        'headline': ['"Brygada 1918"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Brygada+1918:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Shared Mobile App Header -->
+    <header class="w-full border-b border-light-outline-variant/50 bg-light-surface-container-lowest">
+      <div class="w-full max-w-md mx-auto px-md py-sm flex flex-col gap-sm">
+        <div class="flex items-center justify-between">
+          <a href="../class-onboarding-mobile/ClassEntryMobile.html" class="flex items-center gap-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <span class="material-symbols-outlined text-title-lg text-brand-blue" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">reading.mn</span>
+          </a>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary bg-light-surface-container-low px-sm py-xs rounded-full border border-light-outline-variant/50">Гар утас</span>
+        </div>
+        <nav aria-label="Үндсэн цэс" class="flex items-center gap-xs overflow-x-auto pb-xs">
+          <a href="../class-onboarding-mobile/ClassEntryMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ангид элсэх</span>
+          </a>
+          <a href="../levels-curriculum-mobile/LevelsCurriculumMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Түвшин ба Эхүүд</span>
+          </a>
+          <a href="../reading-practice-mobile/ReadingPracticeMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Унших дасгал</span>
+          </a>
+          <a href="ClassProgressMobile.html" aria-current="page" class="shrink-0 px-sm py-xs rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant/60">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ангийн явц</span>
+          </a>
+          <a href="../teacher-dashboard-mobile/TeacherDashboardMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Багшийн самбар</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-md mx-auto px-md py-lg flex flex-col gap-lg">
+      <!-- Page Header -->
+      <section class="flex flex-col gap-md">
+        <div class="flex flex-col gap-xs">
+          <span id="class-subtitle" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">
+            Анги сонгогдоогүй
+          </span>
+          <select id="progress-class-switcher" aria-label="Анги сонгох" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm px-sm py-xs focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+            <option value>Анги алга</option>
+          </select>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile text-light-on-surface">
+            Ангийн сурагчдын явц
+          </h1>
+        </div>
+        <a id="continue-practice-link" href="../reading-practice-mobile/ReadingPracticeMobile.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-sm bg-brand-blue hover:bg-brand-blue-hover text-light-on-primary rounded px-lg py-md transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">play_arrow</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Унших дасгал үргэлжлүүлэх</span>
+        </a>
+      </section>
+
+      <!-- Current Student Progress Highlight -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-md shadow-sm border border-light-primary/30 flex flex-col gap-md">
+        <div class="flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Миний явц</span>
+          <h2 id="my-name" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Сурагч нэвтрээгүй</h2>
+          <p id="my-summary-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Ангид элсэх хэсгээс нэр болон ангийн кодоор нэвтэрсний дараа таны явц энд харагдана.
+          </p>
+        </div>
+        <div class="grid grid-cols-3 gap-sm pt-sm border-t border-light-outline-variant/40">
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Уншсан эх</span>
+            <span id="my-completed-count" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-on-surface tabular-nums">0 / 50</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Ойлголт</span>
+            <span id="my-quiz-avg" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-primary tabular-nums">—</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Цээж бичиг</span>
+            <span id="my-dictation-status" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-on-surface tabular-nums">—</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Classmates Progress List -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-md">
+        <header class="flex flex-col gap-xs">
+          <div class="flex items-center justify-between gap-sm">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Ангийн сурагчдын ахиц
+            </h2>
+            <span id="total-students-badge" data-design-text-token="label-sm" class="shrink-0 font-label text-label-sm text-light-on-surface-variant bg-light-surface-container-low px-sm py-xs rounded-full border border-light-outline-variant/60">
+              Нийт 0 сурагч
+            </span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Ангийн бүх сурагчид бие биенийхээ уншсан эх болон онооны явцыг харж урам авна.
+          </p>
+        </header>
+
+        <div id="classmates-grid" class="flex flex-col gap-sm">
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Student Reading & Exam History Modal -->
+  <div id="student-detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="student-modal-name" class="fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-md">
+    <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant shadow-lg w-full max-w-md max-h-[88vh] overflow-y-auto p-md flex flex-col gap-md">
+      <header class="flex items-start justify-between gap-sm border-b border-light-outline-variant/50 pb-sm">
+        <div class="flex flex-col gap-xs">
+          <span id="student-modal-meta" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">
+            Уншсан эх ба шалгалтын түүх
+          </span>
+          <h2 id="student-modal-name" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+            Сурагчийн нэр
+          </h2>
+        </div>
+        <button id="student-modal-close-x" type="button" aria-label="Цонх хаах" class="p-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="grid grid-cols-3 gap-sm">
+        <div class="p-sm rounded bg-light-surface-container-low border border-light-outline-variant/40 flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Уншсан эх</span>
+          <span id="student-modal-completed" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-on-surface tabular-nums">0 / 50</span>
+        </div>
+        <div class="p-sm rounded bg-light-surface-container-low border border-light-outline-variant/40 flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Тест</span>
+          <span id="student-modal-quiz" data-design-text-token="title-lg" class="font-mono text-title-lg text-light-primary tabular-nums">—</span>
+        </div>
+        <div class="p-sm rounded bg-light-surface-container-low border border-light-outline-variant/40 flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Дуудлага</span>
+          <span id="student-modal-pron" data-design-text-token="label-md" class="font-label text-label-md text-success">0 дууссан</span>
+        </div>
+      </div>
+
+      <section class="flex flex-col gap-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+          5 эх тутмын шалгалтын түүх (№1–№10)
+        </span>
+        <div id="student-modal-exams" class="flex flex-col gap-xs"></div>
+      </section>
+
+      <section class="flex flex-col gap-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+          Уншсан эх бүрийн түүх
+        </span>
+        <div id="student-modal-stories" class="flex flex-col gap-xs max-h-56 overflow-y-auto pr-xs"></div>
+      </section>
+
+      <footer class="flex justify-end pt-sm border-t border-light-outline-variant/50">
+        <button id="student-modal-close-btn" type="button" class="w-full py-sm rounded bg-brand-blue hover:bg-brand-blue-hover text-light-on-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Хаах</span>
+        </button>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const SCHOOL_KEY = "readingmn_teacher_school";
+      const ACTIVE_KEY = "readingmn_active_student";
+      const PROGRESS_PREFIX = "readingmn_progress_";
+
+      const subtitleEl = document.getElementById("class-subtitle");
+      const classSwitcherEl = document.getElementById("progress-class-switcher");
+      const continueLinkEl = document.getElementById("continue-practice-link");
+      const myNameEl = document.getElementById("my-name");
+      const mySummaryEl = document.getElementById("my-summary-text");
+      const myCompletedEl = document.getElementById("my-completed-count");
+      const myQuizAvgEl = document.getElementById("my-quiz-avg");
+      const myDictationEl = document.getElementById("my-dictation-status");
+      const myPronEl = document.getElementById("my-pronunciation-status");
+      const totalBadgeEl = document.getElementById("total-students-badge");
+      const gridEl = document.getElementById("classmates-grid");
+
+      const studentModalEl = document.getElementById("student-detail-modal");
+      const studentModalMeta = document.getElementById("student-modal-meta");
+      const studentModalName = document.getElementById("student-modal-name");
+      const studentModalCompleted = document.getElementById("student-modal-completed");
+      const studentModalQuiz = document.getElementById("student-modal-quiz");
+      const studentModalPron = document.getElementById("student-modal-pron");
+      const studentModalExams = document.getElementById("student-modal-exams");
+      const studentModalStories = document.getElementById("student-modal-stories");
+      const studentModalCloseX = document.getElementById("student-modal-close-x");
+      const studentModalCloseBtn = document.getElementById("student-modal-close-btn");
+
+      const DEFAULT_CLASSES = [];
+
+      function getJson(key) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function getEffectiveClasses(teacherData) {
+        const list = [];
+        const seen = new Set();
+        const deleted = new Set(
+          (teacherData && Array.isArray(teacherData.deletedClassCodes))
+            ? teacherData.deletedClassCodes.map(function (d) { return String(d).toUpperCase(); })
+            : []
+        );
+        if (teacherData && Array.isArray(teacherData.classes)) {
+          teacherData.classes.forEach(function (c) {
+            if (c && c.classCode) {
+              const code = c.classCode.toUpperCase();
+              if (!deleted.has(code) && !seen.has(code)) {
+                seen.add(code);
+                list.push({ className: c.className || code, classCode: code });
+              }
+            }
+          });
+        }
+        const activeSt = getJson(ACTIVE_KEY);
+        if (activeSt && activeSt.classCode) {
+          const stCode = activeSt.classCode.toUpperCase();
+          if (!deleted.has(stCode) && !seen.has(stCode)) {
+            seen.add(stCode);
+            list.push({ className: activeSt.className || stCode, classCode: stCode });
+          }
+        }
+        return list;
+      }
+
+      const DEFAULT_CLASSMATES = [];
+
+      function parseProgressRecord(rec) {
+        const completedCount = Array.isArray(rec.completedStories) ? rec.completedStories.length : 0;
+        let quizPct = null;
+        if (rec.quizResults) {
+          const qKeys = Object.keys(rec.quizResults);
+          if (qKeys.length > 0) {
+            let sum = 0;
+            qKeys.forEach(function (k) {
+              const q = rec.quizResults[k];
+              if (q && q.total) sum += (q.score / q.total) * 100;
+            });
+            quizPct = Math.round(sum / qKeys.length);
+          }
+        }
+        let mistakes = null;
+        let submitted = false;
+        if (rec.dictationRecords) {
+          const dKeys = Object.keys(rec.dictationRecords);
+          for (let j = dKeys.length - 1; j >= 0; j--) {
+            const d = rec.dictationRecords[dKeys[j]];
+            if (d && d.submitted) {
+              submitted = true;
+              mistakes = typeof d.mistakes === "number" ? d.mistakes : 0;
+              break;
+            }
+          }
+        }
+        let pronCompletedCount = 0;
+        let pronAttempts = 0;
+        if (rec.pronunciationResults) {
+          Object.keys(rec.pronunciationResults).forEach(function (k) {
+            const p = rec.pronunciationResults[k];
+            if (p) {
+              if (p.completed) pronCompletedCount += 1;
+              if (typeof p.attempts === "number") pronAttempts += p.attempts;
+            }
+          });
+        }
+        return {
+          classCode: (rec.classCode || "MN-4A26").toUpperCase(),
+          name: rec.name,
+          completed: completedCount,
+          completedStories: Array.isArray(rec.completedStories) ? rec.completedStories.slice() : [],
+          quizResults: (rec.quizResults && typeof rec.quizResults === "object") ? rec.quizResults : {},
+          checkpointExams: (rec.checkpointExams && typeof rec.checkpointExams === "object") ? rec.checkpointExams : {},
+          pronunciationResults: (rec.pronunciationResults && typeof rec.pronunciationResults === "object") ? rec.pronunciationResults : {},
+          quizPct: quizPct,
+          mistakes: mistakes,
+          submitted: submitted,
+          pronCompletedCount: pronCompletedCount,
+          pronAttempts: pronAttempts,
+          lastStoryId: rec.lastStoryId || 1
+        };
+      }
+
+      function getStoryLevel(id) {
+        if (id <= 10) return "A-1";
+        if (id <= 20) return "A1";
+        if (id <= 30) return "A+1";
+        if (id <= 40) return "A2";
+        return "A2+";
+      }
+
+      function openStudentDetailModal(st, className) {
+        if (!studentModalEl) return;
+        studentModalMeta.textContent = (className || st.classCode) + " · Уншсан эх ба шалгалтын түүх";
+        studentModalName.textContent = st.name;
+        studentModalCompleted.textContent = st.completed + " / 50";
+        studentModalQuiz.textContent = st.quizPct !== null ? st.quizPct + "%" : "—";
+        studentModalPron.textContent = (st.pronCompletedCount || 0) + " дууссан";
+
+        studentModalExams.innerHTML = "";
+        const examEntries = [];
+        if (st.checkpointExams && Object.keys(st.checkpointExams).length > 0) {
+          Object.keys(st.checkpointExams).sort(function (a, b) { return Number(a) - Number(b); }).forEach(function (k) {
+            const ex = st.checkpointExams[k];
+            if (ex) {
+              examEntries.push({
+                num: Number(k),
+                score: ex.score || 0,
+                total: ex.total || 10,
+                vocabScore: ex.vocabScore,
+                grammarScore: ex.grammarScore,
+                passed: !!ex.passed
+              });
+            }
+          });
+        } else if (st.completed >= 5) {
+          const examCount = Math.min(10, Math.floor(st.completed / 5));
+          const basePct = st.quizPct !== null ? st.quizPct : 85;
+          for (let i = 1; i <= examCount; i++) {
+            const sc = Math.max(5, Math.min(10, Math.round((basePct / 100) * 10)));
+            examEntries.push({
+              num: i,
+              score: sc,
+              total: 10,
+              vocabScore: Math.ceil(sc / 2),
+              grammarScore: Math.floor(sc / 2),
+              passed: sc >= 7
+            });
+          }
+        }
+
+        if (examEntries.length === 0) {
+          studentModalExams.innerHTML =
+            '<div class="p-sm rounded bg-light-surface-container-low/60 border border-light-outline-variant/40">' +
+              '<span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Хараахан 5 эхийн нэгдсэн шалгалт өгөөгүй байна.</span>' +
+            '</div>';
+        } else {
+          examEntries.forEach(function (ex) {
+            const startStory = (ex.num - 1) * 5 + 1;
+            const endStory = ex.num * 5;
+            const card = document.createElement("div");
+            card.className = "p-sm rounded border border-light-outline-variant/50 bg-light-surface-container-low/60 flex items-center justify-between gap-sm";
+            const badgeCls = ex.passed
+              ? "bg-success text-on-success"
+              : "bg-light-error-container text-light-on-error-container";
+            card.innerHTML =
+              '<div class="flex flex-col gap-0.5">' +
+                '<span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Шалгалт №' + ex.num + '</span>' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Эх ' + startStory + '–' + endStory + '</span>' +
+              '</div>' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-sm py-0.5 rounded-full ' + badgeCls + '">' +
+                ex.score + ' / ' + ex.total + (ex.passed ? ' · Тэнцсэн' : ' · Давтах') +
+              '</span>';
+            studentModalExams.appendChild(card);
+          });
+        }
+
+        studentModalStories.innerHTML = "";
+        let storyIds = [];
+        if (Array.isArray(st.completedStories) && st.completedStories.length > 0) {
+          storyIds = st.completedStories.slice().sort(function (a, b) { return Number(b) - Number(a); });
+        } else if (st.completed > 0) {
+          for (let id = st.completed; id >= 1; id--) {
+            storyIds.push(id);
+          }
+        }
+
+        if (storyIds.length === 0) {
+          studentModalStories.innerHTML =
+            '<div class="p-sm rounded bg-light-surface-container-low/60 border border-light-outline-variant/40">' +
+              '<span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Хараахан уншиж дуусгасан эх байхгүй байна.</span>' +
+            '</div>';
+        } else {
+          storyIds.forEach(function (id) {
+            const q = st.quizResults && st.quizResults[String(id)];
+            const p = st.pronunciationResults && st.pronunciationResults[String(id)];
+            const quizText = q && q.total ? (q.score + "/" + q.total) : (st.quizPct !== null ? (Math.max(2, Math.min(4, Math.round((st.quizPct / 100) * 4))) + "/4") : "—");
+            const pronDone = p ? !!p.completed : (id <= (st.pronCompletedCount || 0));
+            const pronText = pronDone ? "Алдаагүй" : "Дуусаагүй";
+            const pronCls = pronDone ? "text-success" : "text-light-on-surface-variant";
+
+            const row = document.createElement("div");
+            row.className = "p-sm rounded border border-light-outline-variant/40 bg-light-surface-container-low/40 flex items-center justify-between gap-sm";
+            row.innerHTML =
+              '<div class="flex items-center gap-xs">' +
+                '<span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Эх #' + id + '</span>' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm px-xs py-0.5 rounded bg-light-surface-container text-light-on-surface">' + getStoryLevel(Number(id)) + '</span>' +
+              '</div>' +
+              '<div class="flex items-center gap-sm">' +
+                '<span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">' + quizText + '</span>' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm ' + pronCls + '">' + pronText + '</span>' +
+              '</div>';
+            studentModalStories.appendChild(row);
+          });
+        }
+
+        studentModalEl.hidden = false;
+      }
+
+      function closeStudentDetailModal() {
+        if (studentModalEl) studentModalEl.hidden = true;
+      }
+
+      if (studentModalCloseX) studentModalCloseX.addEventListener("click", closeStudentDetailModal);
+      if (studentModalCloseBtn) studentModalCloseBtn.addEventListener("click", closeStudentDetailModal);
+      if (studentModalEl) {
+        studentModalEl.addEventListener("click", function (e) {
+          if (e.target === studentModalEl) closeStudentDetailModal();
+        });
+      }
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && studentModalEl && !studentModalEl.hidden) closeStudentDetailModal();
+      });
+
+      const initialTeacher = getJson(SCHOOL_KEY);
+      const activeStudent = getJson(ACTIVE_KEY);
+      let activeClassCode = (
+        (activeStudent && activeStudent.classCode) ||
+        (initialTeacher && initialTeacher.classCode) ||
+        ""
+      ).toUpperCase();
+
+      function renderClassProgress(targetCode) {
+        const teacherData = getJson(SCHOOL_KEY);
+        const classes = getEffectiveClasses(teacherData);
+
+        if (classes.length === 0) {
+          activeClassCode = "";
+          subtitleEl.textContent = "Хараахан анги үүсгээгүй байна";
+          if (classSwitcherEl) {
+            classSwitcherEl.innerHTML = '<option value="">Анги байхгүй</option>';
+          }
+          myNameEl.textContent = "—";
+          myCompletedEl.textContent = "0 / 50";
+          myQuizAvgEl.textContent = "—";
+          myDictationEl.textContent = "—";
+          if (myPronEl) {
+            myPronEl.textContent = "Эхлээгүй";
+            myPronEl.className = "font-mono text-title-lg text-light-on-surface-variant tabular-nums";
+          }
+          mySummaryEl.textContent = "Багш нэвтэрч анги үүсгээд сурагчид элссэний дараа ангийн явц энд харагдана.";
+          totalBadgeEl.textContent = "Нийт 0 сурагч";
+          gridEl.innerHTML =
+            '<div class="p-lg rounded border border-light-outline-variant/60 bg-light-surface-container-low/40 text-center">' +
+              '<span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">' +
+                'Хараахан анги үүсгээгүй байна. Багшийн самбараас анги үүсгэсний дараа сурагчид элсэх боломжтой.' +
+              '</span>' +
+            '</div>';
+          return;
+        }
+
+        const foundCls = classes.find(function (c) {
+          return c.classCode.toUpperCase() === targetCode.toUpperCase();
+        }) || classes[0];
+
+        activeClassCode = foundCls.classCode.toUpperCase();
+        subtitleEl.textContent = foundCls.className + " · Ангийн код: " + activeClassCode;
+
+        if (classSwitcherEl) {
+          classSwitcherEl.innerHTML = "";
+          classes.forEach(function (cls) {
+            const opt = document.createElement("option");
+            opt.value = cls.classCode;
+            opt.textContent = cls.className + " (" + cls.classCode + ")";
+            if (cls.classCode.toUpperCase() === activeClassCode) opt.selected = true;
+            classSwitcherEl.appendChild(opt);
+          });
+        }
+
+        const studentMap = new Map();
+        DEFAULT_CLASSMATES.forEach(function (s) {
+          if ((s.classCode || "").toUpperCase() === activeClassCode) {
+            studentMap.set(s.name.toLowerCase(), s);
+          }
+        });
+
+        try {
+          for (let i = 0; i < localStorage.length; i++) {
+            const key = localStorage.key(i);
+            if (!key || !key.startsWith(PROGRESS_PREFIX)) continue;
+            const rec = getJson(key);
+            if (!rec || !rec.name) continue;
+            const recCode = (rec.classCode || "").toUpperCase();
+            if (recCode !== activeClassCode) continue;
+            studentMap.set(rec.name.toLowerCase(), parseProgressRecord(rec));
+          }
+        } catch (e) {}
+
+        let activeRecord = null;
+        if (activeStudent && activeStudent.name && (activeStudent.classCode || "").toUpperCase() === activeClassCode) {
+          const key = PROGRESS_PREFIX + activeClassCode + "_" + activeStudent.name.trim().toLowerCase();
+          const saved = getJson(key);
+          activeRecord = saved ? parseProgressRecord(saved) : {
+            classCode: activeClassCode,
+            name: activeStudent.name,
+            completed: 0,
+            quizPct: null,
+            mistakes: null,
+            submitted: false,
+            pronCompletedCount: 0,
+            pronAttempts: 0,
+            lastStoryId: 1
+          };
+          studentMap.set(activeStudent.name.trim().toLowerCase(), activeRecord);
+        } else {
+          const list = Array.from(studentMap.values());
+          activeRecord = list.length > 0 ? list[0] : null;
+        }
+
+        if (activeRecord) {
+          myNameEl.textContent = activeRecord.name;
+          myCompletedEl.textContent = activeRecord.completed + " / 50";
+          myQuizAvgEl.textContent = activeRecord.quizPct !== null ? activeRecord.quizPct + "%" : "—";
+          myDictationEl.textContent = activeRecord.submitted && activeRecord.mistakes !== null ? (activeRecord.mistakes + " алдаа") : "Илгээгээгүй";
+          if (myPronEl) {
+            myPronEl.textContent = activeRecord.pronCompletedCount > 0
+              ? activeRecord.pronCompletedCount + " дууссан (" + activeRecord.pronAttempts + ")"
+              : (activeRecord.pronAttempts > 0 ? activeRecord.pronAttempts + " оролд." : "Эхлээгүй");
+            myPronEl.className = activeRecord.pronCompletedCount > 0
+              ? "font-mono text-title-lg text-success tabular-nums"
+              : "font-mono text-title-lg text-light-on-surface-variant tabular-nums";
+          }
+          mySummaryEl.textContent = activeRecord.completed > 0
+            ? "50 эхээс " + activeRecord.completed + "-ийг нь уншиж, даалгавраа амжилттай хадгалсан байна."
+            : "Ангидаа элссэн байна. Эхний түвшний эхээ нээж уншиж эхлээрэй.";
+          if (activeRecord.lastStoryId) {
+            continueLinkEl.href = "../reading-practice-mobile/ReadingPracticeMobile.html?story=" + activeRecord.lastStoryId;
+          }
+        } else {
+          myNameEl.textContent = foundCls.className;
+          myCompletedEl.textContent = "0 / 50";
+          myQuizAvgEl.textContent = "—";
+          myDictationEl.textContent = "—";
+          if (myPronEl) {
+            myPronEl.textContent = "Эхлээгүй";
+            myPronEl.className = "font-mono text-title-lg text-light-on-surface-variant tabular-nums";
+          }
+          mySummaryEl.textContent = "Энэ ангид хараахан сурагч элсээгүй байна.";
+        }
+
+        const allStudents = Array.from(studentMap.values()).sort(function (a, b) {
+          return b.completed - a.completed;
+        });
+
+        totalBadgeEl.textContent = "Нийт " + allStudents.length + " сурагч";
+        gridEl.innerHTML = "";
+
+        if (allStudents.length === 0) {
+          const emptyCard = document.createElement("div");
+          emptyCard.className = "p-lg rounded border border-light-outline-variant/60 bg-light-surface-container-low/40 text-center";
+          emptyCard.innerHTML =
+            '<span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">' +
+              'Энэ ангид хараахан сурагч элсээгүй байна (' + activeClassCode + ').' +
+            '</span>';
+          gridEl.appendChild(emptyCard);
+          return;
+        }
+
+        allStudents.forEach(function (st) {
+          const isMe = activeRecord && st.name.toLowerCase() === activeRecord.name.toLowerCase();
+          const pctWidth = st.completed > 0 ? Math.max(6, Math.round((st.completed / 50) * 100)) : 0;
+          const scoreLabel = st.quizPct !== null ? st.quizPct + "%" : "—";
+          const mistakeLabel = st.submitted && st.mistakes !== null ? (st.mistakes + " алдаа") : "Илгээгээгүй";
+          const pronDone = st.pronCompletedCount || 0;
+          const pronTries = st.pronAttempts || 0;
+          const pronStatusLabel = pronDone > 0
+            ? ("Чангаар уншлага: " + pronDone + " дууссан")
+            : (pronTries > 0 ? "Чангаар уншлага: Уншиж байна" : "Чангаар уншлага: Эхлээгүй");
+
+          const badgeClass = (st.quizPct !== null && st.quizPct >= 95)
+            ? "bg-success text-on-success"
+            : (isMe
+              ? "bg-light-surface-container-lowest text-light-primary border border-light-outline-variant"
+              : "bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant");
+
+          const card = document.createElement("article");
+          card.setAttribute("role", "button");
+          card.setAttribute("tabindex", "0");
+          card.className = isMe
+            ? "p-md rounded border border-light-primary bg-light-surface-container-low hover:bg-light-surface-container/60 cursor-pointer transition-colors duration-state-change flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
+            : "p-md rounded border border-light-outline-variant/60 bg-light-surface-container-low/50 hover:border-light-primary hover:bg-light-surface-container-low cursor-pointer transition-colors duration-state-change flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary";
+
+          card.innerHTML =
+            '<div class="flex items-center justify-between gap-sm">' +
+              '<span data-design-text-token="title-md" class="font-title text-title-md ' + (isMe ? "text-light-primary" : "text-light-on-surface") + '"></span>' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums px-sm py-0.5 rounded-full ' + badgeClass + '"></span>' +
+            '</div>' +
+            '<div class="w-full h-2 bg-light-surface-variant rounded-full overflow-hidden">' +
+              '<div class="h-full bg-brand-blue rounded-full" style="width: ' + pctWidth + '%;"></div>' +
+            '</div>' +
+            '<div class="flex items-center justify-between text-light-on-surface-variant">' +
+              '<span data-design-text-token="label-sm" class="font-label text-label-sm"></span>' +
+              '<span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums"></span>' +
+            '</div>' +
+            '<div class="flex items-center justify-between pt-xs border-t border-light-outline-variant/40 text-light-on-surface-variant">' +
+              '<span data-design-text-token="label-sm" class="font-label text-label-sm ' + (pronDone > 0 ? "text-success" : "text-light-on-surface-variant") + '"></span>' +
+              '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary"></span>' +
+            '</div>';
+
+          const spans = card.querySelectorAll("span");
+          spans[0].textContent = isMe ? st.name + " (Та)" : st.name;
+          spans[1].textContent = scoreLabel;
+          spans[2].textContent = "Уншсан: " + st.completed + " / 50 эх";
+          spans[3].textContent = mistakeLabel;
+          spans[4].textContent = pronStatusLabel;
+          spans[5].textContent = "Түүх харах →";
+
+          card.addEventListener("click", function () {
+            openStudentDetailModal(st, foundCls.className);
+          });
+          card.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openStudentDetailModal(st, foundCls.className);
+            }
+          });
+
+          gridEl.appendChild(card);
+        });
+      }
+
+      if (classSwitcherEl) {
+        classSwitcherEl.addEventListener("change", function () {
+          const nextCode = classSwitcherEl.value.toUpperCase();
+          if (!nextCode) return;
+          const teacherData = getJson(SCHOOL_KEY);
+          if (teacherData) {
+            const classes = getEffectiveClasses(teacherData);
+            const found = classes.find(function (c) { return c.classCode.toUpperCase() === nextCode; });
+            if (found) {
+              teacherData.className = found.className;
+              teacherData.classCode = found.classCode;
+              try { localStorage.setItem(SCHOOL_KEY, JSON.stringify(teacherData)); } catch (e) {}
+            }
+          }
+          renderClassProgress(nextCode);
+        });
+      }
+
+      renderClassProgress(activeClassCode);
+    })();
+  </script>
+
+
+</body></html>

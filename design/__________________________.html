@@ -1,0 +1,578 @@
+<!DOCTYPE html><html lang="mn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading.mn — Түвшин ба Эхүүдийн сан</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d2bde8f7838fce72===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#2563EB',
+        'brand-blue-hover': '#1D4ED8',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#495C95',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACBFFF',
+        'light-on-secondary-container': '#394C84',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#121C2A',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#D0DBED',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E6EEFF',
+        'light-surface-container-high': '#DEE9FC',
+        'light-surface-container-highest': '#D9E3F6',
+        'light-on-surface': '#121C2A',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#27313F',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#091421',
+        'dark-on-background': '#D9E3F6',
+        'dark-surface': '#091421',
+        'dark-surface-dim': '#091421',
+        'dark-surface-bright': '#303A48',
+        'dark-surface-container-lowest': '#050F1C',
+        'dark-surface-container-low': '#121C2A',
+        'dark-surface-container': '#16202E',
+        'dark-surface-container-high': '#212B39',
+        'dark-surface-container-highest': '#2B3544',
+        'dark-on-surface': '#D9E3F6',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#D9E3F6',
+        'dark-inverse-on-surface': '#27313F',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'card-pad': '20px',
+        'xl': '24px',
+        'section': '32px',
+        'page-y': '40px',
+      },
+      fontFamily: {
+        'display': ['"Brygada 1918"', 'sans-serif'],
+        'headline': ['"Brygada 1918"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Brygada+1918:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Shared Mobile App Header -->
+    <header class="w-full border-b border-light-outline-variant/50 bg-light-surface-container-lowest">
+      <div class="w-full max-w-md mx-auto px-md py-sm flex flex-col gap-sm">
+        <div class="flex items-center justify-between">
+          <a href="../class-onboarding-mobile/ClassEntryMobile.html" class="flex items-center gap-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <span class="material-symbols-outlined text-title-lg text-brand-blue" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">reading.mn</span>
+          </a>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary bg-light-surface-container-low px-sm py-xs rounded-full border border-light-outline-variant/50">Гар утас</span>
+        </div>
+        <nav aria-label="Үндсэн цэс" class="flex items-center gap-xs overflow-x-auto pb-xs">
+          <a href="../class-onboarding-mobile/ClassEntryMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ангид элсэх</span>
+          </a>
+          <a href="LevelsCurriculumMobile.html" aria-current="page" class="shrink-0 px-sm py-xs rounded bg-light-surface-container-low text-light-primary border border-light-outline-variant/60">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Түвшин ба Эхүүд</span>
+          </a>
+          <a href="../reading-practice-mobile/ReadingPracticeMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Унших дасгал</span>
+          </a>
+          <a href="../class-progress-mobile/ClassProgressMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Ангийн явц</span>
+          </a>
+          <a href="../teacher-dashboard-mobile/TeacherDashboardMobile.html" class="shrink-0 px-sm py-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Багшийн самбар</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-md mx-auto px-md py-lg flex flex-col gap-lg">
+      <!-- Page Title -->
+      <section class="flex flex-col gap-sm">
+        <div class="flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">
+            4А анги · Шаталсан уншлагын хөтөлбөр
+          </span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile text-light-on-surface">
+            Түвшин ба 10 эхийн даалгавар
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Сурагч хамгийн хөнгөн А-1 түвшнээс эхэлж, түвшин бүрийн 10 эхийг амжилттай гүйцэтгэснээр дараагийн түвшин нээгдэнэ.
+          </p>
+        </div>
+        <div id="overall-progress-pill" class="self-start px-md py-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm flex items-center gap-sm">
+          <span class="material-symbols-outlined text-title-lg text-brand-blue" aria-hidden="true">workspace_premium</span>
+          <span id="overall-progress-text" data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">9 / 50 эх дууссан</span>
+        </div>
+      </section>
+
+      <!-- 5-Level Progression Cards -->
+      <section aria-label="Түвшний шатлал" class="grid grid-cols-2 gap-sm" id="levels-grid">
+        <!-- Populated by JS -->
+      </section>
+
+      <!-- Selected Level 10-Passage List -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-md p-md shadow-sm border border-light-outline-variant/40 flex flex-col gap-md">
+        <header class="flex flex-col gap-sm border-b border-light-outline-variant/50 pb-md">
+          <div class="flex flex-col gap-xs">
+            <div class="flex items-center gap-sm">
+              <span id="selected-level-badge" data-design-text-token="mono-md" class="font-mono text-mono-md px-sm py-0.5 rounded bg-brand-blue text-light-on-primary">A-1</span>
+              <h2 id="selected-level-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+                Хамгийн хөнгөн түвшин (Эхлэл)
+              </h2>
+            </div>
+            <p id="selected-level-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Богино өгүүлбэр, өдөр тутмын энгийн үгстэй 10 эх. Бүх 10 даалгаврыг дуусгаад A1 түвшинг нээнэ үү.
+            </p>
+          </div>
+          <span id="selected-level-counter" data-design-text-token="mono-md" class="self-start font-mono text-mono-md tabular-nums px-md py-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/60 text-light-on-surface">
+            9 / 10 дууссан
+          </span>
+        </header>
+
+        <!-- Unlock Banner (shown when next level unlocks) -->
+        <div id="unlock-toast" hidden class="p-md rounded bg-light-surface-container-low border border-light-primary/40 flex flex-col gap-sm">
+          <div class="flex items-center gap-sm">
+            <span class="material-symbols-outlined text-title-lg text-success" aria-hidden="true">lock_open</span>
+            <span id="unlock-toast-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-bold"></span>
+          </div>
+          <button id="go-next-level-btn" type="button" class="w-full px-md py-sm rounded bg-brand-blue hover:bg-brand-blue-hover text-light-on-primary font-label text-label-sm transition-colors duration-state-change">
+            Дараагийн түвшин рүү орох
+          </button>
+        </div>
+
+        <!-- 10 Passages List -->
+        <div id="passages-list" class="flex flex-col gap-sm">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const levels = [
+        {
+          id: "A-1",
+          name: "Хамгийн хөнгөн түвшин",
+          subtitle: "Short Stories 1–10 · 10 эх",
+          desc: "Богино өгүүлбэр, өдөр тутмын энгийн үгстэй эхний 10 эх. Бүх 10 даалгаврыг дуусгаад A1 түвшинг нээнэ үү.",
+          passages: [
+            { title: "1. The Little Fish", words: 21, status: "done" },
+            { title: "2. The Sleepy Cat", words: 22, status: "done" },
+            { title: "3. The Green Frog", words: 22, status: "done" },
+            { title: "4. The Tall Giraffe", words: 23, status: "done" },
+            { title: "5. The Busy Bee", words: 22, status: "done" },
+            { title: "6. Ben is Playing", words: 23, status: "done" },
+            { title: "7. Anna's Doll Party", words: 23, status: "done" },
+            { title: "8. Baking with Grandma", words: 20, status: "done" },
+            { title: "9. A Day at the Park", words: 24, status: "done" },
+            { title: "10. My Helpful Mother", words: 20, status: "current" }
+          ]
+        },
+        {
+          id: "A1",
+          name: "Суурь түвшин",
+          subtitle: "Short Stories 11–20 · 10 эх",
+          desc: "Өнгөрсөн цаг болон энгийн чадварын өгүүлбэртэй дараагийн 10 эх. Амжилттай гүйцэтгэснээр A+1 түвшин нээгдэнэ.",
+          passages: [
+            { title: "11. The Golden Sun", words: 24, status: "locked" },
+            { title: "12. Rain, Rain!", words: 19, status: "locked" },
+            { title: "13. Beautiful Snow", words: 24, status: "locked" },
+            { title: "14. The Apple Tree", words: 21, status: "locked" },
+            { title: "15. The Shiny Star", words: 22, status: "locked" },
+            { title: "16. The Little Bird", words: 26, status: "locked" },
+            { title: "17. Toby the Tortoise", words: 25, status: "locked" },
+            { title: "18. My Nice Toy Box", words: 28, status: "locked" },
+            { title: "19. The Farm Animals", words: 25, status: "locked" },
+            { title: "20. Alice's New Bicycle", words: 25, status: "locked" }
+          ]
+        },
+        {
+          id: "A+1",
+          name: "Ахисан суурь түвшин",
+          subtitle: "Өгүүллэг ба тайлбар эх · 10 эх",
+          desc: "Богино өгүүллэг, байгаль, аяллын тухай 10 эх. Амжилттай гүйцэтгэснээр A2 түвшин нээгдэнэ.",
+          passages: [
+            { title: "21. Crossing the River", words: 45, status: "locked" },
+            { title: "22. The Young Shepherd", words: 44, status: "locked" },
+            { title: "23. Autumn in the Valley", words: 43, status: "locked" },
+            { title: "24. Lost in the Library", words: 46, status: "locked" },
+            { title: "25. Painting the Ger", words: 43, status: "locked" },
+            { title: "26. A Letter from Abroad", words: 46, status: "locked" },
+            { title: "27. The Music Lesson", words: 45, status: "locked" },
+            { title: "28. Planting Trees", words: 45, status: "locked" },
+            { title: "29. Night Under Stars", words: 45, status: "locked" },
+            { title: "30. Science Fair Day", words: 44, status: "locked" }
+          ]
+        },
+        {
+          id: "A2",
+          name: "Дунд түвшин",
+          subtitle: "Утга зохиол ба мэдээллийн эх · 10 эх",
+          desc: "Дэлгэрэнгүй өгүүлбэр, шинэ үгсийн сантай 10 эх. Амжилттай гүйцэтгэснээр A2+ түвшин нээгдэнэ.",
+          passages: [
+            { title: "31. Eagle Hunters of Altai", words: 52, status: "locked" },
+            { title: "32. The Morin Khuur Story", words: 55, status: "locked" },
+            { title: "33. How Rainbows Form", words: 53, status: "locked" },
+            { title: "34. Journey Across the Steppe", words: 53, status: "locked" },
+            { title: "35. Protecting Wild Horses", words: 52, status: "locked" },
+            { title: "36. The First Train Station", words: 52, status: "locked" },
+            { title: "37. A Day Without Screens", words: 54, status: "locked" },
+            { title: "38. Stars of the Night Sky", words: 53, status: "locked" },
+            { title: "39. Traditional Felt Making", words: 55, status: "locked" },
+            { title: "40. A Journey of Imagination", words: 56, status: "locked" }
+          ]
+        },
+        {
+          id: "A2+",
+          name: "Ахисан дунд · 9–11 анги",
+          subtitle: "B1–B2 үгийн сантай · 10 эх",
+          desc: "9, 10, 11-р ангийн сурагчдад зориулсан 40–50 үгтэй, B1/B2 түвшний үгс багтсан 10 эх. Энэ түвшинг дуусгаснаар хөтөлбөр бүрэн төгсөнө.",
+          passages: [
+            { title: "41. Digital Citizenship at School", words: 44, status: "locked" },
+            { title: "42. Harnessing Wind and Sun", words: 44, status: "locked" },
+            { title: "43. The Art of Public Speaking", words: 44, status: "locked" },
+            { title: "44. Volunteering in the Community", words: 43, status: "locked" },
+            { title: "45. Crossroads of the Silk Road", words: 44, status: "locked" },
+            { title: "46. Protecting Marine Ecosystems", words: 44, status: "locked" },
+            { title: "47. Smart Time Management", words: 43, status: "locked" },
+            { title: "48. AI Tools in Everyday Learning", words: 45, status: "locked" },
+            { title: "49. Preserving Historic Architecture", words: 43, status: "locked" },
+            { title: "50. Lifelong Curiosity", words: 43, status: "locked" }
+          ]
+        }
+      ];
+
+      let unlockedUpTo = 0; // Index in levels: 0 = A-1 unlocked
+      let selectedIndex = 0;
+      let savedExams = {};
+
+      // Sync with saved student progress in localStorage if a student is logged in
+      try {
+        const rawStudent = localStorage.getItem("readingmn_active_student");
+        if (rawStudent) {
+          const st = JSON.parse(rawStudent);
+          if (st && st.name && st.classCode) {
+            const pKey = "readingmn_progress_" + st.classCode.toUpperCase() + "_" + st.name.toLowerCase();
+            const rawProg = localStorage.getItem(pKey);
+            if (rawProg) {
+              const prog = JSON.parse(rawProg);
+              if (prog && prog.checkpointExams) savedExams = prog.checkpointExams;
+              if (prog && Array.isArray(prog.completedStories)) {
+                const doneSet = new Set(prog.completedStories);
+                let foundCurrent = false;
+                levels.forEach(function (lvl, lvlIdx) {
+                  let lvlDone = 0;
+                  lvl.passages.forEach(function (p, pIdx) {
+                    const storyId = lvlIdx * 10 + pIdx + 1;
+                    if (doneSet.has(storyId)) {
+                      p.status = "done";
+                      lvlDone++;
+                    } else if (!foundCurrent && lvlIdx <= unlockedUpTo) {
+                      p.status = "current";
+                      foundCurrent = true;
+                    } else {
+                      p.status = "locked";
+                    }
+                  });
+                  if (lvlDone === 10 && lvlIdx + 1 < levels.length) {
+                    unlockedUpTo = lvlIdx + 1;
+                  }
+                });
+                selectedIndex = unlockedUpTo;
+              }
+            }
+          }
+        }
+      } catch (e) {}
+
+      const levelsGrid = document.getElementById("levels-grid");
+      const passagesList = document.getElementById("passages-list");
+      const selectedBadge = document.getElementById("selected-level-badge");
+      const selectedTitle = document.getElementById("selected-level-title");
+      const selectedDesc = document.getElementById("selected-level-desc");
+      const selectedCounter = document.getElementById("selected-level-counter");
+      const overallText = document.getElementById("overall-progress-text");
+      const unlockToast = document.getElementById("unlock-toast");
+      const unlockToastText = document.getElementById("unlock-toast-text");
+      const goNextBtn = document.getElementById("go-next-level-btn");
+
+      function countDone(level) {
+        return level.passages.filter(function (p) { return p.status === "done"; }).length;
+      }
+
+      function render() {
+        let totalDone = 0;
+        levels.forEach(function (lvl) { totalDone += countDone(lvl); });
+        overallText.textContent = totalDone + " / 50 эх дууссан";
+
+        // Render 5 level cards
+        levelsGrid.innerHTML = "";
+        levels.forEach(function (lvl, idx) {
+          const isUnlocked = idx <= unlockedUpTo;
+          const isSelected = idx === selectedIndex;
+          const done = countDone(lvl);
+
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.disabled = !isUnlocked;
+          btn.className = "text-left rounded-md p-card-pad border transition-colors duration-state-change flex flex-col gap-sm " +
+            (idx === 4 ? "col-span-2 " : "") +
+            (isSelected
+              ? "bg-light-surface-container-lowest border-light-primary shadow-sm ring-2 ring-light-primary/20"
+              : isUnlocked
+                ? "bg-light-surface-container-lowest border-light-outline-variant/60 hover:bg-light-surface-container-low cursor-pointer"
+                : "bg-light-surface-container-low border-light-outline-variant/40 opacity-75 cursor-not-allowed");
+
+          btn.innerHTML =
+            '<div class="flex items-center justify-between gap-sm w-full">' +
+              '<span data-design-text-token="title-md" class="font-mono text-title-md ' + (isUnlocked ? 'text-light-primary' : 'text-light-on-surface-variant') + '">' + lvl.id + '</span>' +
+              '<span class="material-symbols-outlined text-title-md ' + (done === 10 ? 'text-success' : isUnlocked ? 'text-light-primary' : 'text-light-on-surface-variant') + '" aria-hidden="true">' +
+                (done === 10 ? 'check_circle' : isUnlocked ? 'lock_open' : 'lock') +
+              '</span>' +
+            '</div>' +
+            '<div class="flex flex-col">' +
+              '<span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">' + lvl.name + '</span>' +
+              '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">' + lvl.subtitle + '</span>' +
+            '</div>' +
+            '<div class="w-full h-1.5 bg-light-surface-variant rounded-full overflow-hidden mt-xs">' +
+              '<div class="h-full bg-brand-blue rounded-full" style="width: ' + (done * 10) + '%"></div>' +
+            '</div>' +
+            '<span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface-variant">' +
+              (isUnlocked ? done + ' / 10 дууссан' : 'Түгжээтэй') +
+            '</span>';
+
+          if (isUnlocked) {
+            btn.addEventListener("click", function () {
+              selectedIndex = idx;
+              unlockToast.hidden = true;
+              render();
+            });
+          }
+          levelsGrid.appendChild(btn);
+        });
+
+        // Render selected level details & 10 passages
+        const active = levels[selectedIndex];
+        const activeDone = countDone(active);
+        selectedBadge.textContent = active.id;
+        selectedTitle.textContent = active.name;
+        selectedDesc.textContent = active.desc;
+        selectedCounter.textContent = activeDone + " / 10 дууссан";
+
+        passagesList.innerHTML = "";
+        active.passages.forEach(function (p, pIdx) {
+          const card = document.createElement("article");
+          const isDone = p.status === "done";
+          const isCurrent = p.status === "current";
+
+          card.className = "p-md rounded border flex items-center justify-between gap-md " +
+            (isCurrent
+              ? "bg-light-surface-container-low border-light-primary"
+              : isDone
+                ? "bg-light-surface-container-lowest border-light-outline-variant/60"
+                : "bg-light-surface-container-low/60 border-light-outline-variant/40 opacity-80");
+
+          const statusHtml = isDone
+            ? '<span data-design-text-token="label-sm" class="font-label text-label-sm text-success inline-flex items-center gap-xs"><span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>Дууссан</span>'
+            : isCurrent
+              ? '<div class="flex items-center gap-xs">' +
+                  '<a href="../reading-practice-mobile/ReadingPracticeMobile.html?story=' + (selectedIndex * 10 + pIdx + 1) + '" class="px-md py-xs rounded bg-brand-blue hover:bg-brand-blue-hover text-light-on-primary font-label text-label-sm transition-colors duration-state-change">Эхлэх</a>' +
+                  '<button type="button" data-complete-idx="' + pIdx + '" class="px-sm py-xs rounded bg-light-surface-container-lowest hover:bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-sm transition-colors duration-state-change">Дуусгах</button>' +
+                '</div>'
+              : '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant inline-flex items-center gap-xs"><span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>Хүлээгдэж буй</span>';
+
+          card.innerHTML =
+            '<div class="flex flex-col gap-xs">' +
+              '<span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">' + p.title + '</span>' +
+              '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Аудио · Тест · Цээж бичиг · ' + p.words + ' үг</span>' +
+            '</div>' +
+            statusHtml;
+
+          passagesList.appendChild(card);
+
+          // Insert 5-passage combined Grammar & Vocabulary Checkpoint Exam after passage 5 (pIdx===4) and 10 (pIdx===9)
+          if (pIdx === 4 || pIdx === 9) {
+            const halfIdx = pIdx === 4 ? 0 : 1;
+            const examId = selectedIndex * 2 + halfIdx + 1;
+            const startIdx = halfIdx * 5;
+            const groupDone = active.passages.slice(startIdx, startIdx + 5).filter(function (item) { return item.status === "done"; }).length;
+            const isExamUnlocked = groupDone === 5;
+            const examResult = savedExams[String(examId)];
+            const isTaken = Boolean(examResult);
+            const isPassed = examResult && examResult.passed;
+
+            const examCard = document.createElement("article");
+            examCard.className = "p-md rounded-md border flex flex-col gap-sm " +
+              (isTaken
+                ? (isPassed ? "bg-light-surface-container-low border-success/60" : "bg-light-surface-container-low border-light-outline-variant/60")
+                : isExamUnlocked
+                  ? "bg-light-surface-container border-light-primary shadow-sm"
+                  : "bg-light-surface-container-low/70 border-light-outline-variant/50");
+
+            const rangeText = (selectedIndex * 10 + startIdx + 1) + "–" + (selectedIndex * 10 + startIdx + 5);
+            const actionHtml = isTaken
+              ? '<div class="flex items-center justify-between gap-sm pt-xs border-t border-light-outline-variant/40">' +
+                  '<span data-design-text-token="mono-md" class="font-mono text-mono-md ' + (isPassed ? 'text-success' : 'text-light-on-surface-variant') + ' inline-flex items-center gap-xs"><span class="material-symbols-outlined text-title-md" aria-hidden="true">' + (isPassed ? 'verified' : 'lock') + '</span>' + (isPassed ? 'Тэнцсэн' : 'Өгсөн') + ' (' + examResult.score + '/10)</span>' +
+                  '<a href="../checkpoint-exam-mobile/CheckpointExamMobile.html?exam=' + examId + '" class="px-md py-xs rounded bg-light-surface-container-lowest hover:bg-light-surface-container border border-light-outline-variant text-light-primary font-label text-label-sm transition-colors duration-state-change">Дүн харах</a>' +
+                '</div>'
+              : isExamUnlocked
+                ? '<a href="../checkpoint-exam-mobile/CheckpointExamMobile.html?exam=' + examId + '" class="w-full inline-flex items-center justify-center gap-xs px-md py-sm rounded bg-brand-blue hover:bg-brand-blue-hover text-light-on-primary font-label text-label-sm transition-colors duration-state-change"><span class="material-symbols-outlined text-title-md" aria-hidden="true">quiz</span>Шалгалт өгөх (1 удаа)</a>'
+                : '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant inline-flex items-center gap-xs"><span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>' + groupDone + ' / 5 эх уншсан · Түгжээтэй</span>';
+
+            examCard.innerHTML =
+              '<div class="flex items-center gap-sm">' +
+                '<div class="w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 flex items-center justify-center shrink-0">' +
+                  '<span class="material-symbols-outlined text-title-md ' + (isPassed ? 'text-success' : isExamUnlocked ? 'text-brand-blue' : 'text-light-on-surface-variant') + '" aria-hidden="true">assignment_turned_in</span>' +
+                '</div>' +
+                '<div class="flex flex-col">' +
+                  '<span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Нэгдсэн шалгалт №' + examId + ' · Эх ' + rangeText + '</span>' +
+                  '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">5 эхийн дүрэм ба үгийн сан · 10 асуулт</span>' +
+                '</div>' +
+              '</div>' +
+              actionHtml;
+
+            passagesList.appendChild(examCard);
+          }
+        });
+
+        // Wire "Дуусгах" demo button to unlock next passage / next level
+        passagesList.querySelectorAll("[data-complete-idx]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const idx = Number(btn.getAttribute("data-complete-idx"));
+            active.passages[idx].status = "done";
+            if (idx + 1 < active.passages.length) {
+              active.passages[idx + 1].status = "current";
+            } else if (selectedIndex + 1 < levels.length && unlockedUpTo === selectedIndex) {
+              unlockedUpTo = selectedIndex + 1;
+              levels[unlockedUpTo].passages[0].status = "current";
+              unlockToastText.textContent = "Баяр хүргэе! " + active.id + " түвшин дуусч, " + levels[unlockedUpTo].id + " түвшин нээгдлээ!";
+              unlockToast.hidden = false;
+            }
+            render();
+          });
+        });
+      }
+
+      goNextBtn.addEventListener("click", function () {
+        if (selectedIndex + 1 <= unlockedUpTo) {
+          selectedIndex = selectedIndex + 1;
+          unlockToast.hidden = true;
+          render();
+        }
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>
