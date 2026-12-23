@@ -370,10 +370,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
       saveStudentProgressLocal(student, nextProg);
       setActiveProgress(nextProg);
       setStorageTick((t) => t + 1);
-
-      if (authReady && firebaseUser && firebaseUser.emailVerified) {
-        void syncProgressToFirestore(student, nextProg, firebaseUser.uid);
-      }
+const ownerUid = firebaseUser?.emailVerified ? firebaseUser.uid : undefined;
+    void syncProgressToFirestore(student, nextProg, ownerUid);
+    
     },
     [authReady, firebaseUser]
   );
