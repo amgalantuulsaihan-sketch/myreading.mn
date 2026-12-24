@@ -385,7 +385,6 @@ export function collectStudentRecords(
 
   const map = new Map<string, StudentRecordSummary>();
 
-  // Cloud records first, then local overrides if fresher on client
   cloudRecords.forEach((rec) => {
     const recClass = (rec.classCode || '').trim().toUpperCase();
     if (recClass !== filterCode) return;
@@ -559,8 +558,6 @@ export function collectClassReports(
   return rows;
 }
 
-// ---------- FIRESTORE SYNC HELPERS ----------
-
 function simpleHash(input: string): string {
   let hash = 5381;
   for (let i = 0; i < input.length; i++) {
@@ -702,11 +699,11 @@ export async function syncProgressToFirestore(
   progress: StudentProgress,
   uid: string
 ): Promise<boolean> {
- const classCode = sanitizeCode(student.classCode, 'MN-4A26');
+  const classCode = sanitizeCode(student.classCode, 'MN-4A26');
   const classMeta = await lookupClassByCode(classCode);
-  const ownerId = classMeta?.ownerId || uid;
+  const teacherId = classMeta?.ownerId || '';
 
-  if (!ownerId) {
+  if (!uid) {
     return false;
   }
 
@@ -722,12 +719,16 @@ export async function syncProgressToFirestore(
   ).slice(0, 30);
 
   const lastStoryId = Math.min(30, Math.max(1, Math.floor(Number(progress.lastStoryId || 1))));
+  const schoolCode = sanitizeCode(classMeta?.schoolCode || student.schoolCode || 'SCH-2026');
 
   try {
     const snap = await getDoc(ref);
     if (snap.exists()) {
       await updateDoc(ref, {
         name: student.name.trim().slice(0, 80),
+        classCode,
+        schoolCode,
+        ...(teacherId ? { teacherId } : {}),
         lastStoryId,
         completedStories: sanitizedStories,
         quizResults: progress.quizResults || {},
@@ -740,10 +741,10 @@ export async function syncProgressToFirestore(
       await setDoc(ref, {
         progressId,
         ownerId: uid,
-        teacherId: classMeta.ownerId,
+        teacherId,
         name: student.name.trim().slice(0, 80),
         classCode,
-        schoolCode: sanitizeCode(classMeta.schoolCode || student.schoolCode || 'SCH-2026'),
+        schoolCode,
         lastStoryId,
         completedStories: sanitizedStories,
         quizResults: progress.quizResults || {},
